@@ -1,0 +1,29 @@
+/* Crosshairs screen (crosshairs.js) */
+#view-crosshairs.active { overflow: auto; padding: 18px 22px 40px; }
+.xh-head h2 { margin: 0 0 4px; }
+.xh-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 12px 0 6px; }
+#xh-search { width: 240px; }
+.xh-cats { display: flex; flex-wrap: wrap; gap: 4px; }
+.xh-cats button.active { border-color: var(--accent); color: var(--accent); }
+.xh-bg { color: var(--muted); font-size: 13px; display: flex; align-items: center; gap: 6px; }
+
+.xh-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin-top: 8px; }
+.xh-card { background: var(--panel); border: 1px solid var(--line); border-radius: 3px; overflow: hidden; display: flex; flex-direction: column; }
+.xh-canvas { width: 100%; height: 120px; display: block; }
+/* the chosen background (street, sky, ...) is painted inside the canvas by crosshairs.js */
+.xh-info { padding: 8px 10px 0; display: flex; align-items: center; gap: 6px; min-width: 0; }
+.xh-info b { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.xh-cat, .xh-hero { font-size: 11px; padding: 1px 6px; border-radius: 3px; background: var(--panel-2); color: var(--muted); text-transform: capitalize; }
+.xh-cat.streamer { color: var(--accent); }
+.xh-actions { display: flex; align-items: center; gap: 6px; padding: 8px 10px 10px; }
+.xh-actions .xh-copy { flex: 1; }
+.xh-fav.on { color: var(--accent); border-color: var(--accent); }
+.xh-actions a { text-decoration: none; padding: 4px 6px; }
+.xh-more { text-align: center; margin-top: 14px; }
+
+@media (max-width: 760px) {
+  #view-crosshairs.active { padding: 12px; }
+  #xh-search { width: 100%; }
+  .xh-grid { grid-template-columns: repeat(2, 1fr); gap: 6px; }
+  .xh-canvas { height: 100px; }
+}

@@ -1,0 +1,129 @@
+/* Extra numbers from the Deadlock API: Match History glance, hero Stats, Meta page, lobby lines. */
+.good { color: var(--good, #97da79); }
+.bad { color: var(--bad, #e0663f); }
+.warn { color: #f0c060; }
+.st-loading { color: var(--muted); font-size: 13px; padding: 14px 2px; }
+.st-loading::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 50%;
+  border: 2px solid var(--accent-2); border-right-color: transparent; animation: st-spin .8s linear infinite; vertical-align: -1px; }
+@keyframes st-spin { to { transform: rotate(360deg); } }
+
+.st-card { padding: 14px 16px; min-width: 0; }
+.st-card .kicker { display: block; color: var(--accent); font-weight: 700; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; }
+.st-cardhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+.st-cardhead .kicker { margin: 0; }
+.st-cardhead select { padding: 4px 8px; font-size: 13px; }
+.st-sub { color: var(--muted); font-size: 13px; margin-top: 6px; }
+.st-section { margin: 22px 0 8px; font-size: 20px; }
+.st-gap { margin-top: 16px; }
+.st-stack { display: grid; gap: 12px; align-content: start; min-width: 0; }
+
+/* rank badge */
+.st-rank { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--rank); }
+.st-rank img { width: 22px; height: 22px; object-fit: contain; }
+.st-rank.big { font: 700 26px/1.1 var(--display); gap: 12px; }
+.st-rank.big img { width: 64px; height: 64px; }
+.st-rank.none { color: var(--muted); }
+
+/* rank spread: one bar per badge */
+.st-spread { display: flex; align-items: flex-end; gap: 1px; height: 46px; margin-top: 12px; }
+.st-spread.tall { height: 90px; }
+.st-spread i { flex: 1; min-width: 1px; background: var(--rank); opacity: .35; border-radius: 1px 1px 0 0; }
+.st-spread i.me { opacity: 1; box-shadow: 0 0 0 1px var(--cream); }
+.st-spread-names { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px; font-size: 10px; margin-top: 4px; }
+
+/* you, at a glance */
+.profile-box { margin-top: 14px; }
+.st-glance { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 12px; margin-bottom: 12px; }
+.st-big { font: 700 40px/1 var(--display); }
+.st-big small { font: 500 13px var(--label); color: var(--muted); margin-left: 8px; }
+.st-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; margin-top: 12px; }
+.st-grid.wide { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 0; }
+.st-grid b { display: block; font-size: 16px; }
+.st-grid span { font-size: 12px; color: var(--muted); }
+.st-cols { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 12px; margin-bottom: 12px; }
+
+/* tables */
+.st-table { display: grid; gap: 2px; font-size: 13px; }
+.st-tr { display: grid; align-items: center; gap: 10px; padding: 4px 6px; border-radius: 4px; }
+.st-th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 1px; }
+.st-click { cursor: pointer; }
+.st-click:hover { background: var(--panel-2); }
+.st-heroes-table .st-tr { grid-template-columns: 30px minmax(70px, 1.2fr) minmax(70px, 1fr) 44px 110px 70px; }
+.st-meta-table .st-tr { grid-template-columns: 34px 30px minmax(80px, 1.3fr) 56px 46px 50px 110px 64px 72px; }
+.st-hero { width: 28px; height: 28px; border-radius: 4px; object-fit: cover; }
+.st-item { width: 26px; height: 26px; border-radius: 4px; object-fit: contain; background: #0b0e0f; padding: 2px; }
+.st-item.weapon { box-shadow: inset 0 -2px 0 #d08c3c; }
+.st-item.vitality { box-shadow: inset 0 -2px 0 #7cbb4c; }
+.st-item.spirit { box-shadow: inset 0 -2px 0 #a46fd6; }
+.st-gamesbar { display: flex; align-items: center; gap: 6px; }
+.st-bar { flex: 1; height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; min-width: 30px; }
+.st-bar i { display: block; height: 100%; background: var(--accent-2); }
+.st-bar.dim i { background: var(--line-2); }
+.st-tier { font: 700 15px var(--display); text-align: center; border-radius: 4px; padding: 2px 0; color: #121d22; }
+.t-S { background: #ef6a3d; } .t-A { background: #f0b04a; } .t-B { background: #e9dcb8; } .t-C { background: #8fb7c0; } .t-D { background: #6b7477; }
+
+/* people (mates, rivals) and the friends feed */
+.st-people, .st-feed, .st-mini { display: grid; gap: 4px; }
+.st-person, .st-feedrow, .st-mrow { display: grid; align-items: center; gap: 10px; padding: 4px 6px; border-radius: 4px; font-size: 13px; }
+.st-person { grid-template-columns: 30px minmax(0, 1fr) auto; }
+.st-person img, .st-noav { width: 30px; height: 30px; border-radius: 50%; background: var(--panel-2); }
+.st-person b, .st-mrow > span, .st-feedrow b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.st-person small, .st-mrow small, .st-feedrow small { display: block; color: var(--muted); font-size: 11px; }
+.st-wr { font-weight: 700; }
+.st-feedrow { grid-template-columns: 30px minmax(0, 1fr) 48px 90px auto; }
+.st-feedrow .res { font-weight: 800; font-size: 12px; }
+.st-feedrow .res.win { color: var(--good); } .st-feedrow .res.loss { color: var(--bad); }
+.st-mrow { grid-template-columns: auto minmax(0, 1fr) auto; }
+.st-mrow:has(.st-bar) { grid-template-columns: auto minmax(0, 1fr) 70px 54px; }
+.st-mrow:has(.st-tops) { grid-template-columns: 30px minmax(0, 1fr) auto; }
+.st-mrow b { text-align: right; }
+.st-num { color: var(--muted); font-weight: 700; width: 22px; text-align: right; }
+.st-tops { display: flex; gap: 3px; }
+.st-tops .st-hero { width: 22px; height: 22px; }
+.st-pair { display: flex; align-items: center; gap: 3px; }
+.st-pair i { color: var(--muted); font-style: normal; font-size: 11px; }
+
+/* hero page stats */
+.st-hgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 12px; }
+.st-hgrid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#hero-numbers > .panel { margin-bottom: 12px; }
+.st-order { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.st-step { display: grid; justify-items: center; text-align: center; gap: 3px; width: 92px; font-size: 12px; }
+.st-step .st-item { width: 40px; height: 40px; }
+.st-step b { font-size: 12px; line-height: 1.2; }
+.st-step small { color: var(--muted); font-size: 10px; }
+.st-arrow { color: var(--muted); font-size: 20px; }
+
+/* meta page */
+.st-meta-layout { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr); gap: 12px; margin-top: 12px; }
+#meta-board { max-height: 520px; overflow-y: auto; }
+
+/* match history extras */
+.awards { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.award { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--panel-2); border: 1px solid var(--line-2); }
+.award.lvl-2 { border-color: #c0c7cc; } .award.lvl-3 { border-color: #e8c05a; }
+
+/* scoreboard lobby line */
+.sb-scout { display: flex; align-items: center; gap: 4px; font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sb-scout img { width: 16px; height: 16px; object-fit: contain; flex: none; }
+
+/* crosshair preview */
+.xh-preview { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0; }
+.xh-preview label { font-size: 13px; color: var(--muted); }
+.xh-preview input { flex: 1; min-width: 200px; max-width: 420px; padding: 6px 10px; }
+.xh-preview-out img { height: 64px; background: #2a3236; border-radius: 4px; padding: 4px; }
+
+@media (max-width: 1100px) {
+  .st-hgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st-meta-layout, .st-cols { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .st-glance, .st-hgrid, .st-hgrid.two { grid-template-columns: minmax(0, 1fr); }
+  .st-grid.wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st-heroes-table .st-tr { grid-template-columns: 28px minmax(0, 1fr) 40px 44px; }
+  .st-heroes-table .st-tr > :nth-child(5), .st-heroes-table .st-tr > :nth-child(6) { display: none; }
+  .st-meta-table .st-tr { grid-template-columns: 30px 28px minmax(0, 1fr) 52px 44px 48px; }
+  .st-meta-table .st-tr > :nth-child(n+7) { display: none; }
+  .st-feedrow { grid-template-columns: 28px minmax(0, 1fr) 44px; }
+  .st-feedrow > :nth-child(n+4) { display: none; }
+}

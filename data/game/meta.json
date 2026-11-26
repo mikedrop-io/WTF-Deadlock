@@ -1,0 +1,12 @@
+{
+  "fetched_at": "2026-11-05T14:26:32+00:00",
+  "source": "https://api.deadlock-api.com",
+  "client_version": 6805,
+  "curated_files": [
+    "creators.json",
+    "deadlockmeta.json",
+    "feeds.json",
+    "objectives.json",
+    "timeline.json"
+  ]
+}

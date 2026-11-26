@@ -1,0 +1,8 @@
+{
+ "_about": "Hero combos shown on each hero's page. hero = the hero's name as the app shows it. steps run left to right: 1-4 = that hero's abilities (by slot), item1-item4 = active item slots, or shoot, alt_fire, reload, melee, heavy_melee, parry, dash, jump, crouch, slide, mantle. The app shows each step's icon with the player's own key. note is optional.",
+ "_example": {"hero": "Abrams", "name": "Example", "steps": ["3", "1", "heavy_melee"], "note": "Optional tip."},
+ "updated": "2026-11-05",
+ "combos": [
+  {"hero": "Billy", "name": "Bashdown – Blasted – Bashdown", "steps": ["1", "3", "1"]}
+ ]
+}

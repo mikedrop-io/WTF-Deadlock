@@ -1,0 +1,1664 @@
+{
+ "generated": "2026-10-21T16:01:40+00:00",
+ "days": 14,
+ "heroes": {
+  "1": {
+   "gun": 0.182,
+   "melee": 0.053,
+   "spirit": 0.765,
+   "heal_pm": 252,
+   "cc": 1.3,
+   "matches": 114249
+  },
+  "2": {
+   "gun": 0.231,
+   "melee": 0.063,
+   "spirit": 0.706,
+   "heal_pm": 155,
+   "cc": 1.0,
+   "matches": 81946
+  },
+  "3": {
+   "gun": 0.36,
+   "melee": 0.024,
+   "spirit": 0.616,
+   "heal_pm": 60,
+   "cc": 0.3,
+   "matches": 80108
+  },
+  "4": {
+   "gun": 0.267,
+   "melee": 0.08,
+   "spirit": 0.653,
+   "heal_pm": 926,
+   "cc": 0.6,
+   "matches": 57359
+  },
+  "6": {
+   "gun": 0.321,
+   "melee": 0.508,
+   "spirit": 0.171,
+   "heal_pm": 469,
+   "cc": 2.0,
+   "matches": 68784
+  },
+  "7": {
+   "gun": 0.418,
+   "melee": 0.028,
+   "spirit": 0.554,
+   "heal_pm": 224,
+   "cc": 1.3,
+   "matches": 107059
+  },
+  "8": {
+   "gun": 0.317,
+   "melee": 0.054,
+   "spirit": 0.63,
+   "heal_pm": 220,
+   "cc": 0.3,
+   "matches": 29125
+  },
+  "10": {
+   "gun": 0.504,
+   "melee": 0.091,
+   "spirit": 0.405,
+   "heal_pm": 129,
+   "cc": 1.9,
+   "matches": 66331
+  },
+  "11": {
+   "gun": 0.36,
+   "melee": 0.117,
+   "spirit": 0.522,
+   "heal_pm": 371,
+   "cc": 0.0,
+   "matches": 62913
+  },
+  "12": {
+   "gun": 0.174,
+   "melee": 0.101,
+   "spirit": 0.725,
+   "heal_pm": 471,
+   "cc": 0.9,
+   "matches": 46630
+  },
+  "13": {
+   "gun": 0.839,
+   "melee": 0.036,
+   "spirit": 0.126,
+   "heal_pm": 289,
+   "cc": 1.0,
+   "matches": 154445
+  },
+  "14": {
+   "gun": 0.478,
+   "melee": 0.098,
+   "spirit": 0.423,
+   "heal_pm": 100,
+   "cc": 1.3,
+   "matches": 58650
+  },
+  "15": {
+   "gun": 0.213,
+   "melee": 0.148,
+   "spirit": 0.64,
+   "heal_pm": 234,
+   "cc": 0.6,
+   "matches": 108893
+  },
+  "16": {
+   "gun": 0.182,
+   "melee": 0.283,
+   "spirit": 0.536,
+   "heal_pm": 257,
+   "cc": 0.0,
+   "matches": 50582
+  },
+  "17": {
+   "gun": 0.295,
+   "melee": 0.037,
+   "spirit": 0.668,
+   "heal_pm": 42,
+   "cc": 2.0,
+   "matches": 41058
+  },
+  "18": {
+   "gun": 0.161,
+   "melee": 0.11,
+   "spirit": 0.729,
+   "heal_pm": 555,
+   "cc": 0.3,
+   "matches": 71725
+  },
+  "19": {
+   "gun": 0.191,
+   "melee": 0.075,
+   "spirit": 0.734,
+   "heal_pm": 338,
+   "cc": 0.3,
+   "matches": 73919
+  },
+  "20": {
+   "gun": 0.401,
+   "melee": 0.136,
+   "spirit": 0.463,
+   "heal_pm": 386,
+   "cc": 1.3,
+   "matches": 63197
+  },
+  "25": {
+   "gun": 0.611,
+   "melee": 0.082,
+   "spirit": 0.307,
+   "heal_pm": 194,
+   "cc": 1.3,
+   "matches": 20177
+  },
+  "27": {
+   "gun": 0.276,
+   "melee": 0.308,
+   "spirit": 0.416,
+   "heal_pm": 503,
+   "cc": 0.6,
+   "matches": 67369
+  },
+  "31": {
+   "gun": 0.294,
+   "melee": 0.093,
+   "spirit": 0.613,
+   "heal_pm": 166,
+   "cc": 1.0,
+   "matches": 111366
+  },
+  "35": {
+   "gun": 0.284,
+   "melee": 0.306,
+   "spirit": 0.41,
+   "heal_pm": 281,
+   "cc": 1.6,
+   "matches": 29593
+  },
+  "50": {
+   "gun": 0.369,
+   "melee": 0.086,
+   "spirit": 0.546,
+   "heal_pm": 45,
+   "cc": 0.3,
+   "matches": 52187
+  },
+  "52": {
+   "gun": 0.23,
+   "melee": 0.051,
+   "spirit": 0.719,
+   "heal_pm": 292,
+   "cc": 1.0,
+   "matches": 23998
+  },
+  "58": {
+   "gun": 0.53,
+   "melee": 0.039,
+   "spirit": 0.431,
+   "heal_pm": 137,
+   "cc": 1.3,
+   "matches": 31202
+  },
+  "60": {
+   "gun": 0.201,
+   "melee": 0.102,
+   "spirit": 0.696,
+   "heal_pm": 100,
+   "cc": 1.0,
+   "matches": 25976
+  },
+  "63": {
+   "gun": 0.102,
+   "melee": 0.037,
+   "spirit": 0.861,
+   "heal_pm": 216,
+   "cc": 0.0,
+   "matches": 93069
+  },
+  "64": {
+   "gun": 0.47,
+   "melee": 0.316,
+   "spirit": 0.215,
+   "heal_pm": 271,
+   "cc": 0.0,
+   "matches": 97724
+  },
+  "65": {
+   "gun": 0.605,
+   "melee": 0.12,
+   "spirit": 0.275,
+   "heal_pm": 252,
+   "cc": 2.0,
+   "matches": 90293
+  },
+  "66": {
+   "gun": 0.182,
+   "melee": 0.075,
+   "spirit": 0.743,
+   "heal_pm": 1347,
+   "cc": 1.0,
+   "matches": 69274
+  },
+  "67": {
+   "gun": 0.434,
+   "melee": 0.116,
+   "spirit": 0.449,
+   "heal_pm": 82,
+   "cc": 2.0,
+   "matches": 101566
+  },
+  "69": {
+   "gun": 0.316,
+   "melee": 0.117,
+   "spirit": 0.567,
+   "heal_pm": 118,
+   "cc": 0.6,
+   "matches": 35923
+  },
+  "72": {
+   "gun": 0.33,
+   "melee": 0.45,
+   "spirit": 0.22,
+   "heal_pm": 349,
+   "cc": 1.0,
+   "matches": 60215
+  },
+  "76": {
+   "gun": 0.249,
+   "melee": 0.075,
+   "spirit": 0.676,
+   "heal_pm": 286,
+   "cc": 1.3,
+   "matches": 88582
+  },
+  "77": {
+   "gun": 0.142,
+   "melee": 0.131,
+   "spirit": 0.727,
+   "heal_pm": 386,
+   "cc": 1.3,
+   "matches": 50736
+  },
+  "78": {
+   "gun": 0.398,
+   "melee": 0.027,
+   "spirit": 0.575,
+   "heal_pm": 180,
+   "cc": 1.3,
+   "matches": 113722
+  },
+  "79": {
+   "gun": 0.319,
+   "melee": 0.131,
+   "spirit": 0.55,
+   "heal_pm": 225,
+   "cc": 1.3,
+   "matches": 66995
+  },
+  "80": {
+   "gun": 0.528,
+   "melee": 0.356,
+   "spirit": 0.117,
+   "heal_pm": 366,
+   "cc": 0.6,
+   "matches": 46032
+  },
+  "81": {
+   "gun": 0.212,
+   "melee": 0.111,
+   "spirit": 0.676,
+   "heal_pm": 412,
+   "cc": 0.3,
+   "matches": 56278
+  },
+  "84": {
+   "gun": 0.793,
+   "melee": 0.159,
+   "spirit": 0.047,
+   "heal_pm": 204,
+   "cc": 0.6,
+   "matches": 222280
+  },
+  "85": {
+   "gun": 0.37,
+   "melee": 0.067,
+   "spirit": 0.563,
+   "heal_pm": 42,
+   "cc": 2.3,
+   "matches": 115255
+  },
+  "86": {
+   "gun": 0.282,
+   "melee": 0.059,
+   "spirit": 0.659,
+   "heal_pm": 366,
+   "cc": 2.6,
+   "matches": 75877
+  },
+  "87": {
+   "gun": 0.373,
+   "melee": 0.102,
+   "spirit": 0.524,
+   "heal_pm": 75,
+   "cc": 0.3,
+   "matches": 9615
+  },
+  "88": {
+   "gun": 0.101,
+   "melee": 0.15,
+   "spirit": 0.749,
+   "heal_pm": 398,
+   "cc": 3.3,
+   "matches": 129554
+  }
+ },
+ "items": {
+  "1548066885": {
+   "name": "Extended Magazine",
+   "tags": {},
+   "from": [],
+   "into": [
+    2463960640,
+    2356412290
+   ]
+  },
+  "1009965641": {
+   "name": "Monster Rounds",
+   "tags": {},
+   "from": [],
+   "into": [
+    709540378
+   ]
+  },
+  "709540378": {
+   "name": "Cultist Sacrifice",
+   "tags": {},
+   "from": [
+    1009965641
+   ]
+  },
+  "811521119": {
+   "name": "Tesla Bullets",
+   "tags": {},
+   "from": [],
+   "into": [
+    710436191
+   ]
+  },
+  "710436191": {
+   "name": "Capacitor",
+   "tags": {},
+   "from": [
+    811521119
+   ]
+  },
+  "2678489038": {
+   "name": "Hollow Point",
+   "tags": {},
+   "from": []
+  },
+  "2064029594": {
+   "name": "Opening Rounds",
+   "tags": {},
+   "from": [
+    3077079169
+   ]
+  },
+  "3077079169": {
+   "name": "High-Velocity Rounds",
+   "tags": {},
+   "from": [],
+   "into": [
+    2064029594,
+    2152872419,
+    673001892,
+    690458959
+   ]
+  },
+  "1437614329": {
+   "name": "Melee Lifesteal",
+   "tags": {},
+   "from": [],
+   "into": [
+    1252627263
+   ]
+  },
+  "4204808176": {
+   "name": "Rebuttal",
+   "tags": {
+    "melee": 26.8
+   },
+   "from": []
+  },
+  "1414025773": {
+   "name": "Counterspell",
+   "tags": {
+    "spirit": 24.0
+   },
+   "from": []
+  },
+  "3791587546": {
+   "name": "Weighted Shots",
+   "tags": {
+    "cc": 22.0
+   },
+   "from": [
+    393974127
+   ]
+  },
+  "1342610602": {
+   "name": "Close Quarters",
+   "tags": {
+    "melee": 20.0
+   },
+   "from": [],
+   "into": [
+    2095565695
+   ]
+  },
+  "3331811235": {
+   "name": "Long Range",
+   "tags": {},
+   "from": [],
+   "into": [
+    2152872419
+   ]
+  },
+  "393974127": {
+   "name": "Slowing Bullets",
+   "tags": {},
+   "from": [],
+   "into": [
+    3791587546
+   ]
+  },
+  "2037039379": {
+   "name": "Inhibitor",
+   "tags": {
+    "heal": 40.0,
+    "gun": 18.0,
+    "spirit": 18.0,
+    "melee": 18.0
+   },
+   "from": []
+  },
+  "1144549437": {
+   "name": "Spirit Shredder",
+   "tags": {},
+   "from": [],
+   "into": [
+    4075861416
+   ]
+  },
+  "2108215830": {
+   "name": "Heroic Aura",
+   "tags": {
+    "gun": 17.0
+   },
+   "from": []
+  },
+  "619484391": {
+   "name": "Silence Wave",
+   "tags": {},
+   "from": []
+  },
+  "1113837674": {
+   "name": "Silencer",
+   "tags": {
+    "spirit": 32.0
+   },
+   "from": []
+  },
+  "1414319208": {
+   "name": "Berserker",
+   "tags": {
+    "gun": 8.0
+   },
+   "from": []
+  },
+  "339443430": {
+   "name": "Frenzy",
+   "tags": {},
+   "from": []
+  },
+  "1282141666": {
+   "name": "Siphon Bullets",
+   "tags": {
+    "gun": 10.0
+   },
+   "from": []
+  },
+  "2010028405": {
+   "name": "Headshot Booster",
+   "tags": {},
+   "from": [],
+   "into": [
+    4053935515
+   ]
+  },
+  "1770441818": {
+   "name": "Weakening Headshot",
+   "tags": {},
+   "from": [],
+   "into": [
+    3884003354
+   ]
+  },
+  "2152872419": {
+   "name": "Sharpshooter",
+   "tags": {},
+   "from": [
+    3331811235,
+    3077079169
+   ]
+  },
+  "4053935515": {
+   "name": "Headhunter",
+   "tags": {},
+   "from": [
+    2010028405
+   ]
+  },
+  "4075861416": {
+   "name": "Spirit Rend",
+   "tags": {},
+   "from": [
+    1144549437
+   ]
+  },
+  "3884003354": {
+   "name": "Crippling Headshot",
+   "tags": {
+    "heal": 35.0
+   },
+   "from": [
+    1770441818
+   ]
+  },
+  "395867183": {
+   "name": "Mystic Shot",
+   "tags": {},
+   "from": []
+  },
+  "1396247347": {
+   "name": "Lucky Shot",
+   "tags": {},
+   "from": []
+  },
+  "2095565695": {
+   "name": "Point Blank",
+   "tags": {
+    "melee": 30.0
+   },
+   "from": [
+    1342610602
+   ]
+  },
+  "3696726732": {
+   "name": "Toxic Bullets",
+   "tags": {
+    "heal": 35.0
+   },
+   "from": []
+  },
+  "2480592370": {
+   "name": "Ricochet",
+   "tags": {},
+   "from": []
+  },
+  "3633614685": {
+   "name": "Extra Health",
+   "tags": {},
+   "from": [],
+   "into": [
+    3585132399,
+    2407781327
+   ]
+  },
+  "499683006": {
+   "name": "Bullet Lifesteal",
+   "tags": {},
+   "from": [],
+   "into": [
+    865846625,
+    1409190604,
+    1055679805
+   ]
+  },
+  "1047818222": {
+   "name": "Debuff Reducer",
+   "tags": {
+    "cc": 25.0
+   },
+   "from": [],
+   "into": [
+    3357231760,
+    1955841979
+   ]
+  },
+  "3731635960": {
+   "name": "Dispel Magic",
+   "tags": {
+    "spirit": 10.0
+   },
+   "from": []
+  },
+  "2163598980": {
+   "name": "Spirit Resilience",
+   "tags": {
+    "spirit": 37.5
+   },
+   "from": []
+  },
+  "3140772621": {
+   "name": "Bullet Resilience",
+   "tags": {
+    "gun": 37.5
+   },
+   "from": []
+  },
+  "1378931225": {
+   "name": "Metal Skin",
+   "tags": {
+    "gun": 12.0
+   },
+   "from": []
+  },
+  "2566692615": {
+   "name": "Healing Booster",
+   "tags": {},
+   "from": [
+    2829638276
+   ],
+   "into": [
+    1427630806
+   ]
+  },
+  "3585132399": {
+   "name": "Fortitude",
+   "tags": {},
+   "from": [
+    3633614685
+   ]
+  },
+  "865846625": {
+   "name": "Leech",
+   "tags": {},
+   "from": [
+    499683006,
+    876563814
+   ]
+  },
+  "3399065363": {
+   "name": "Sprint Boots",
+   "tags": {},
+   "from": [],
+   "into": [
+    3074274290,
+    2447176615,
+    1798666702
+   ]
+  },
+  "3074274290": {
+   "name": "Trophy Collector",
+   "tags": {},
+   "from": [
+    3399065363
+   ]
+  },
+  "2447176615": {
+   "name": "Enduring Speed",
+   "tags": {
+    "cc": 10.0
+   },
+   "from": [
+    3399065363
+   ],
+   "into": [
+    1250307611
+   ]
+  },
+  "334300056": {
+   "name": "Stamina Mastery",
+   "tags": {},
+   "from": [
+    4139877411
+   ]
+  },
+  "668299740": {
+   "name": "Rapid Rounds",
+   "tags": {},
+   "from": [],
+   "into": [
+    2739107182,
+    4104549924
+   ]
+  },
+  "4139877411": {
+   "name": "Extra Stamina",
+   "tags": {},
+   "from": [],
+   "into": [
+    334300056,
+    3977876567,
+    1150006784
+   ]
+  },
+  "2481177645": {
+   "name": "Hunter's Aura",
+   "tags": {
+    "gun": 9.0
+   },
+   "from": []
+  },
+  "1672893796": {
+   "name": "Grit",
+   "tags": {},
+   "from": [],
+   "into": [
+    805079544,
+    112198670,
+    857669956,
+    1644605047
+   ]
+  },
+  "805079544": {
+   "name": "Weapon Shielding",
+   "tags": {
+    "gun": 18.0
+   },
+   "from": [
+    1672893796
+   ]
+  },
+  "112198670": {
+   "name": "Spirit Shielding",
+   "tags": {
+    "spirit": 18.0
+   },
+   "from": [
+    1672893796
+   ]
+  },
+  "1235347618": {
+   "name": "Battle Vest",
+   "tags": {
+    "gun": 18.0
+   },
+   "from": []
+  },
+  "3970837787": {
+   "name": "Enchanter's Emblem",
+   "tags": {
+    "spirit": 18.0
+   },
+   "from": []
+  },
+  "968099481": {
+   "name": "Extra Spirit",
+   "tags": {},
+   "from": [],
+   "into": [
+    7409189,
+    1292979587
+   ]
+  },
+  "1439347412": {
+   "name": "Mystic Regeneration",
+   "tags": {},
+   "from": [],
+   "into": [
+    2947183272
+   ]
+  },
+  "7409189": {
+   "name": "Improved Spirit",
+   "tags": {},
+   "from": [
+    968099481
+   ],
+   "into": [
+    2519598785
+   ]
+  },
+  "2226497419": {
+   "name": "Spiritual Overflow",
+   "tags": {},
+   "from": [
+    876563814
+   ]
+  },
+  "3361075077": {
+   "name": "Return Fire",
+   "tags": {
+    "spirit": 15.0,
+    "gun": 10.0
+   },
+   "from": []
+  },
+  "1193964439": {
+   "name": "Greater Expansion",
+   "tags": {
+    "spirit": 10.0
+   },
+   "from": [
+    754480263
+   ]
+  },
+  "754480263": {
+   "name": "Mystic Expansion",
+   "tags": {},
+   "from": [],
+   "into": [
+    1193964439,
+    3294954488
+   ]
+  },
+  "3776945997": {
+   "name": "Extra Charge",
+   "tags": {},
+   "from": [],
+   "into": [
+    787198704
+   ]
+  },
+  "876563814": {
+   "name": "Spirit Lifesteal",
+   "tags": {},
+   "from": [],
+   "into": [
+    865846625,
+    2226497419,
+    1797283378
+   ]
+  },
+  "2971868509": {
+   "name": "Bullet Resist Shredder",
+   "tags": {
+    "gun": 9.0
+   },
+   "from": []
+  },
+  "3577481646": {
+   "name": "Mystic Reverb",
+   "tags": {},
+   "from": []
+  },
+  "1998374645": {
+   "name": "Mystic Burst",
+   "tags": {},
+   "from": [],
+   "into": [
+    2121044373
+   ]
+  },
+  "2121044373": {
+   "name": "Tankbuster",
+   "tags": {},
+   "from": [
+    1998374645
+   ]
+  },
+  "2081037738": {
+   "name": "Mystic Vulnerability",
+   "tags": {
+    "spirit": 8.0
+   },
+   "from": [],
+   "into": [
+    3005970438
+   ]
+  },
+  "2603935618": {
+   "name": "Healbane",
+   "tags": {
+    "heal": 35.0
+   },
+   "from": []
+  },
+  "1102081447": {
+   "name": "Mystic Slow",
+   "tags": {},
+   "from": [],
+   "into": [
+    493591231
+   ]
+  },
+  "3005970438": {
+   "name": "Escalating Exposure",
+   "tags": {
+    "spirit": 17.0
+   },
+   "from": [
+    2081037738
+   ]
+  },
+  "787198704": {
+   "name": "Rapid Recharge",
+   "tags": {},
+   "from": [
+    3776945997
+   ]
+  },
+  "424779525": {
+   "name": "Omnicharge Signet",
+   "tags": {},
+   "from": []
+  },
+  "380806748": {
+   "name": "Compress Cooldown",
+   "tags": {},
+   "from": [],
+   "into": [
+    3261353684
+   ]
+  },
+  "3261353684": {
+   "name": "Superior Cooldown",
+   "tags": {},
+   "from": [
+    380806748
+   ],
+   "into": [
+    915014646
+   ]
+  },
+  "915014646": {
+   "name": "Transcendent Cooldown",
+   "tags": {},
+   "from": [
+    3261353684
+   ]
+  },
+  "1813726886": {
+   "name": "Slowing Hex",
+   "tags": {},
+   "from": [],
+   "into": [
+    1152158042
+   ]
+  },
+  "1219329868": {
+   "name": "Spirit Sap",
+   "tags": {
+    "spirit": 18.0
+   },
+   "from": [],
+   "into": [
+    2142980412
+   ]
+  },
+  "2142980412": {
+   "name": "Focus Lens",
+   "tags": {
+    "spirit": 18.0
+   },
+   "from": [
+    1219329868
+   ]
+  },
+  "2922054143": {
+   "name": "Rusted Barrel",
+   "tags": {
+    "gun": 19.2
+   },
+   "from": [],
+   "into": [
+    2061878743
+   ]
+  },
+  "2061878743": {
+   "name": "Disarming Hex",
+   "tags": {},
+   "from": [
+    2922054143
+   ]
+  },
+  "1804594021": {
+   "name": "Rescue Beam",
+   "tags": {},
+   "from": [
+    1710079648
+   ]
+  },
+  "3144988365": {
+   "name": "Decay",
+   "tags": {
+    "heal": 50.0
+   },
+   "from": []
+  },
+  "2417568017": {
+   "name": "Scourge",
+   "tags": {
+    "spirit": 40.0,
+    "cc": 20.0
+   },
+   "from": []
+  },
+  "1254091416": {
+   "name": "Knockdown",
+   "tags": {},
+   "from": []
+  },
+  "1371725689": {
+   "name": "Phantom Strike",
+   "tags": {},
+   "from": []
+  },
+  "3270001687": {
+   "name": "Warp Stone",
+   "tags": {
+    "gun": 30.0
+   },
+   "from": []
+  },
+  "1152158042": {
+   "name": "Vortex Web",
+   "tags": {},
+   "from": [
+    1813726886
+   ]
+  },
+  "677738769": {
+   "name": "Refresher",
+   "tags": {
+    "spirit": 14.0,
+    "gun": 15.0
+   },
+   "from": []
+  },
+  "630839635": {
+   "name": "Echo Shard",
+   "tags": {
+    "spirit": 5.0,
+    "gun": 5.0
+   },
+   "from": []
+  },
+  "395944548": {
+   "name": "Torment Pulse",
+   "tags": {
+    "melee": 18.0
+   },
+   "from": []
+  },
+  "3361811174": {
+   "name": "Cheat Death",
+   "tags": {
+    "gun": 15.0,
+    "heal": 60.0
+   },
+   "from": []
+  },
+  "1798666702": {
+   "name": "Shadow Weave",
+   "tags": {},
+   "from": [
+    3399065363
+   ]
+  },
+  "600033864": {
+   "name": "Majestic Leap",
+   "tags": {},
+   "from": []
+  },
+  "2956256701": {
+   "name": "Healing Nova",
+   "tags": {},
+   "from": [
+    1710079648
+   ]
+  },
+  "2059712766": {
+   "name": "Restorative Locket",
+   "tags": {
+    "spirit": 8.0
+   },
+   "from": []
+  },
+  "1710079648": {
+   "name": "Healing Rite",
+   "tags": {},
+   "from": [],
+   "into": [
+    1804594021,
+    2956256701
+   ]
+  },
+  "4121584236": {
+   "name": "Shrink Ray",
+   "tags": {},
+   "from": []
+  },
+  "1797283378": {
+   "name": "Infuser",
+   "tags": {
+    "spirit": 10.0
+   },
+   "from": [
+    876563814
+   ]
+  },
+  "857669956": {
+   "name": "Guardian Ward",
+   "tags": {},
+   "from": [
+    1672893796
+   ],
+   "into": [
+    1662311306
+   ]
+  },
+  "1662311306": {
+   "name": "Divine Barrier",
+   "tags": {
+    "cc": 15
+   },
+   "from": [
+    857669956
+   ]
+  },
+  "1932939246": {
+   "name": "Alchemical Fire",
+   "tags": {},
+   "from": []
+  },
+  "989206714": {
+   "name": "Blood Tribute",
+   "tags": {
+    "spirit": 8.0,
+    "cc": 35.0
+   },
+   "from": []
+  },
+  "3403085434": {
+   "name": "Fleetfoot",
+   "tags": {
+    "gun": 6.0,
+    "cc": 16.0
+   },
+   "from": []
+  },
+  "3977876567": {
+   "name": "Kinetic Dash",
+   "tags": {},
+   "from": [
+    4139877411
+   ]
+  },
+  "1150006784": {
+   "name": "Arcane Surge",
+   "tags": {},
+   "from": [
+    4139877411
+   ]
+  },
+  "3357231760": {
+   "name": "Unstoppable",
+   "tags": {
+    "cc": 65.0
+   },
+   "from": [
+    1047818222
+   ]
+  },
+  "2407781327": {
+   "name": "Colossus",
+   "tags": {
+    "spirit": 17.5,
+    "gun": 17.5
+   },
+   "from": [
+    3633614685
+   ]
+  },
+  "1976391348": {
+   "name": "Cold Front",
+   "tags": {
+    "spirit": 6.0
+   },
+   "from": [],
+   "into": [
+    3812615317
+   ]
+  },
+  "3812615317": {
+   "name": "Arctic Blast",
+   "tags": {
+    "spirit": 10.0
+   },
+   "from": [
+    1976391348
+   ]
+  },
+  "2533252781": {
+   "name": "Ethereal Shift",
+   "tags": {
+    "spirit": 30.0
+   },
+   "from": []
+  },
+  "2617435668": {
+   "name": "Cursed Relic",
+   "tags": {
+    "gun": 15.0,
+    "spirit": 15.0,
+    "melee": 15.0
+   },
+   "from": []
+  },
+  "2951612397": {
+   "name": "Duration Extender",
+   "tags": {},
+   "from": [],
+   "into": [
+    2717651715
+   ]
+  },
+  "2717651715": {
+   "name": "Superior Duration",
+   "tags": {
+    "gun": 8.0
+   },
+   "from": [
+    2951612397
+   ]
+  },
+  "365620721": {
+   "name": "Glass Cannon",
+   "tags": {},
+   "from": []
+  },
+  "1409190604": {
+   "name": "Fury Trance",
+   "tags": {
+    "spirit": 40.0
+   },
+   "from": [
+    499683006
+   ]
+  },
+  "1055679805": {
+   "name": "Vampiric Burst",
+   "tags": {
+    "gun": 10.0
+   },
+   "from": [
+    499683006
+   ]
+  },
+  "1252627263": {
+   "name": "Lifestrike",
+   "tags": {},
+   "from": [
+    1437614329
+   ]
+  },
+  "465043967": {
+   "name": "Spirit Strike",
+   "tags": {},
+   "from": [],
+   "into": [
+    3190916303
+   ]
+  },
+  "3190916303": {
+   "name": "Spirit Snatch",
+   "tags": {
+    "spirit": 15.0,
+    "melee": 15.0
+   },
+   "from": [
+    465043967
+   ]
+  },
+  "26002154": {
+   "name": "Melee Charge",
+   "tags": {
+    "gun": 6.0
+   },
+   "from": [],
+   "into": [
+    800008313
+   ]
+  },
+  "800008313": {
+   "name": "Crushing Fists",
+   "tags": {
+    "gun": 12.0
+   },
+   "from": [
+    26002154
+   ]
+  },
+  "2820116164": {
+   "name": "Diviner's Kevlar",
+   "tags": {},
+   "from": []
+  },
+  "2947183272": {
+   "name": "Radiant Regeneration",
+   "tags": {},
+   "from": [
+    1439347412
+   ]
+  },
+  "2519598785": {
+   "name": "Boundless Spirit",
+   "tags": {},
+   "from": [
+    7409189
+   ]
+  },
+  "2739107182": {
+   "name": "Burst Fire",
+   "tags": {},
+   "from": [
+    668299740
+   ]
+  },
+  "2829638276": {
+   "name": "Extra Regen",
+   "tags": {},
+   "from": [],
+   "into": [
+    2566692615
+   ]
+  },
+  "1292979587": {
+   "name": "Surge of Power",
+   "tags": {},
+   "from": [
+    968099481
+   ]
+  },
+  "1925087134": {
+   "name": "Suppressor",
+   "tags": {
+    "gun": 24.8
+   },
+   "from": []
+  },
+  "84321454": {
+   "name": "Quicksilver Reload",
+   "tags": {},
+   "from": [],
+   "into": [
+    3919289022
+   ]
+  },
+  "3919289022": {
+   "name": "Mercurial Magnum",
+   "tags": {},
+   "from": [
+    84321454
+   ]
+  },
+  "2407033488": {
+   "name": "Intensifying Magazine",
+   "tags": {},
+   "from": []
+  },
+  "2463960640": {
+   "name": "Escalating Resilience",
+   "tags": {
+    "gun": 10.0
+   },
+   "from": [
+    1548066885
+   ]
+  },
+  "4104549924": {
+   "name": "Swift Striker",
+   "tags": {},
+   "from": [
+    668299740
+   ]
+  },
+  "865958998": {
+   "name": "Veil Walker",
+   "tags": {},
+   "from": []
+  },
+  "1644605047": {
+   "name": "Reactive Barrier",
+   "tags": {},
+   "from": [
+    1672893796
+   ],
+   "into": [
+    951866250
+   ]
+  },
+  "951866250": {
+   "name": "Indomitable",
+   "tags": {
+    "spirit": 10.0,
+    "gun": 10.0
+   },
+   "from": [
+    1644605047
+   ]
+  },
+  "3862866912": {
+   "name": "Restorative Shot",
+   "tags": {},
+   "from": []
+  },
+  "2356412290": {
+   "name": "Titanic Magazine",
+   "tags": {},
+   "from": [
+    1548066885
+   ]
+  },
+  "3647584222": {
+   "name": "Split Shot",
+   "tags": {},
+   "from": []
+  },
+  "381961617": {
+   "name": "Active Reload",
+   "tags": {},
+   "from": []
+  },
+  "2800629741": {
+   "name": "Magic Carpet",
+   "tags": {},
+   "from": []
+  },
+  "343572757": {
+   "name": "Spirit Burn",
+   "tags": {
+    "heal": 70.0
+   },
+   "from": []
+  },
+  "493591231": {
+   "name": "Lightning Scroll",
+   "tags": {},
+   "from": [
+    1102081447
+   ]
+  },
+  "3028234315": {
+   "name": "Witchmail",
+   "tags": {
+    "spirit": 22.0
+   },
+   "from": []
+  },
+  "1427630806": {
+   "name": "Healing Tempo",
+   "tags": {
+    "spirit": 10.0
+   },
+   "from": [
+    2566692615
+   ]
+  },
+  "673001892": {
+   "name": "Armor Piercer",
+   "tags": {},
+   "from": [
+    3077079169
+   ]
+  },
+  "3269957497": {
+   "name": "Infinite Rounds",
+   "tags": {},
+   "from": []
+  },
+  "3491236900": {
+   "name": "Plated Armor",
+   "tags": {
+    "gun": 24.0
+   },
+   "from": []
+  },
+  "1955841979": {
+   "name": "Spellbreaker",
+   "tags": {
+    "spirit": 44.0,
+    "cc": 25.0
+   },
+   "from": [
+    1047818222
+   ]
+  },
+  "1250307611": {
+   "name": "Juggernaut",
+   "tags": {
+    "gun": 24.0,
+    "melee": 25.0,
+    "cc": 20.0
+   },
+   "from": [
+    2447176615
+   ]
+  },
+  "2221211450": {
+   "name": "Spellslinger",
+   "tags": {},
+   "from": []
+  },
+  "98582110": {
+   "name": "Stalker",
+   "tags": {},
+   "from": []
+  },
+  "690458959": {
+   "name": "Express Shot",
+   "tags": {},
+   "from": [
+    3077079169
+   ]
+  },
+  "1736094134": {
+   "name": "Seraphim Wings",
+   "tags": {},
+   "from": []
+  },
+  "2054088113": {
+   "name": "Mystical Piano",
+   "tags": {},
+   "from": []
+  },
+  "3949773228": {
+   "name": "Nullification Burst",
+   "tags": {
+    "cc": 40.0
+   },
+   "from": []
+  },
+  "3729138568": {
+   "name": "Celestial Blessing",
+   "tags": {},
+   "from": []
+  },
+  "230297145": {
+   "name": "Eternal Gift",
+   "tags": {},
+   "from": []
+  },
+  "4050602737": {
+   "name": "Mystic Conduit",
+   "tags": {},
+   "from": []
+  },
+  "3568217437": {
+   "name": "Haunting Shot",
+   "tags": {
+    "heal": 40.0,
+    "gun": 24.0,
+    "spirit": 24.0,
+    "melee": 24.0
+   },
+   "from": []
+  },
+  "3523480953": {
+   "name": "Cloak of Opportunity",
+   "tags": {
+    "cc": 40.0
+   },
+   "from": []
+  },
+  "64550694": {
+   "name": "Runed Gauntlets",
+   "tags": {
+    "melee": 50.0
+   },
+   "from": []
+  },
+  "1825399334": {
+   "name": "Electric Slippers",
+   "tags": {},
+   "from": []
+  },
+  "1132564516": {
+   "name": "Prism Blast",
+   "tags": {},
+   "from": []
+  },
+  "1558545403": {
+   "name": "Unstable Concoction",
+   "tags": {},
+   "from": []
+  },
+  "2068250483": {
+   "name": "Frostbite Charm",
+   "tags": {},
+   "from": []
+  },
+  "2319629810": {
+   "name": "Shadow Strike",
+   "tags": {},
+   "from": []
+  },
+  "3294954488": {
+   "name": "Ballistic Enchantment",
+   "tags": {},
+   "from": [
+    754480263
+   ]
+  },
+  "1763073141": {
+   "name": "Recharging Rush",
+   "tags": {},
+   "from": []
+  },
+  "2462046703": {
+   "name": "Golden Goose Egg",
+   "tags": {
+    "gun": 9.0,
+    "spirit": 9.0,
+    "melee": 9.0
+   },
+   "from": []
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "_about": "Popular Deadlock streamers on Twitch. Live now shows them after your own streamers, only while they're live and playing Deadlock. twitch = the channel name in twitch.tv/<name>. Checked like your own list (decapi.me), so keep it short.",
+ "streamers": [
+  {"name": "jamside", "twitch": "jamside"},
+  {"name": "MikaelS1", "twitch": "MikaelS1"},
+  {"name": "Lacari", "twitch": "lacari"},
+  {"name": "m0xyy", "twitch": "m0xyy"},
+  {"name": "average", "twitch": "average"},
+  {"name": "sinatraa", "twitch": "sinatraa"},
+  {"name": "Piggyxdd", "twitch": "piggyxdd"},
+  {"name": "Hydration", "twitch": "hydration"},
+  {"name": "Buds", "twitch": "buds"},
+  {"name": "Lefaawr", "twitch": "lefaawr"},
+  {"name": "Situation", "twitch": "situation"}
+ ]
+}

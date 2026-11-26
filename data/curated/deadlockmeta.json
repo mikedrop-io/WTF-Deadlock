@@ -1,0 +1,605 @@
+{
+  "_about": "Deathy's opinion tier list, read from deadlockmeta.com. The site loads this live (Convex), so it was collected by opening each hero on the page. Notes are Deathy's own words: show them credited to him with a link back. The site warns its descriptions are outdated and some notes contradict the tier shown.",
+  "source": "https://deadlockmeta.com",
+  "author": "Deathy (twitch.tv/deathydl); site by Rikette",
+  "tier_list_updated": "2026-10-04",
+  "collected_on": "2026-10-17",
+  "tiers": {
+    "S+": "Overpowered",
+    "S": "Meta defining",
+    "A": "Strong picks",
+    "B": "Viable",
+    "C": "Situational"
+  },
+  "heroes": [
+    {
+      "name": "Mo & Krill",
+      "tier": "S+",
+      "note": "Mo could be A tier, BUT have not seen him perform YET. People might need to adapt.",
+      "players": [
+        {
+          "name": "PreNutPerplexity",
+          "url": "https://www.twitch.tv/prenutperplexity"
+        },
+        {
+          "name": "Lonaw",
+          "url": "https://www.twitch.tv/LonawDL"
+        }
+      ]
+    },
+    {
+      "name": "Rat King",
+      "tier": "S+",
+      "note": null,
+      "players": []
+    },
+    {
+      "name": "Rem",
+      "tier": "S+",
+      "note": "Spirit Burn meta feels like it hurts Rem a lot but still very good. With the right combos Rem is definitely still S tier, but honestly I've not seen him do as well recently.",
+      "players": []
+    },
+    {
+      "name": "Sinclair",
+      "tier": "S+",
+      "note": "While Sinclair didn't get any changes, he benefits from a lot of the new ult 5AP upgrades and therefore is buffed.",
+      "players": [
+        {
+          "name": "Piggy",
+          "url": "https://www.twitch.tv/piggyxdd"
+        }
+      ]
+    },
+    {
+      "name": "Yamato",
+      "tier": "S+",
+      "note": "My prediction is Yamato becomes S+ tier, she did not get touched at all and was already extremely strong, spirit overall seems a bit stronger than gun, and therefore I think Yamato may become S+ tier. This is a very early conclusion though. She also benefits heavily from the Mystic Reverb change.",
+      "players": [
+        {
+          "name": "FredTheFinch",
+          "url": "https://www.twitch.tv/fredthefinch"
+        },
+        {
+          "name": "Poshypop",
+          "url": "https://www.twitch.tv/poshypop"
+        },
+        {
+          "name": "Wander",
+          "url": "https://twitch.tv/wanderdl"
+        }
+      ]
+    },
+    {
+      "name": "Apollo",
+      "tier": "S",
+      "note": "Solid A tier, tons of potential to push even higher, max riposte, max 3 and max 1 are all really strong abilities and he has a very strong early game.",
+      "players": []
+    },
+    {
+      "name": "Bebop",
+      "tier": "S",
+      "note": "Haven't seen Bebop do as well since the recent patches, I think the hero is still completely fine, putting it B tier based on my own matchmaking experiences.",
+      "players": [
+        {
+          "name": "JonJon",
+          "url": "https://www.twitch.tv/JonJon69"
+        }
+      ]
+    },
+    {
+      "name": "Calico",
+      "tier": "S",
+      "note": "She feels really good to play right now, can buy a lot of strong items (arctic/scourge/spirit burn) etc. and also her gun is pretty good. Solid S tier IMO.",
+      "players": [
+        {
+          "name": "AVG",
+          "url": "https://twitch.tv/avgDL"
+        },
+        {
+          "name": "Hoot",
+          "url": "https://twitch.tv/hootDL"
+        },
+        {
+          "name": "Jaxy",
+          "url": "https://twitch.tv/JaxyDL"
+        },
+        {
+          "name": "Deathy",
+          "url": "https://twitch.tv/deathydl"
+        }
+      ]
+    },
+    {
+      "name": "Celeste",
+      "tier": "S",
+      "note": "The buffs to this hero are significant and she is very strong in the right hands.",
+      "players": []
+    },
+    {
+      "name": "Grey Talon",
+      "tier": "S",
+      "note": "I think the nerfs to Talon were kinda fake, honestly thing the hero is still insanely strong.",
+      "players": [
+        {
+          "name": "Vegas",
+          "url": "https://twitch.tv/Vegas"
+        },
+        {
+          "name": "Lomein",
+          "url": "https://twitch.tv/lomeine"
+        },
+        {
+          "name": "Incon",
+          "url": "https://twitch.tv/Incon"
+        }
+      ]
+    },
+    {
+      "name": "Haze",
+      "tier": "S",
+      "note": "Haze has dominated a ton of matchmaking games I've been in with a pick build focused on dagger + echo shard.",
+      "players": [
+        {
+          "name": "Parzelion",
+          "url": "https://www.twitch.tv/parzelion"
+        },
+        {
+          "name": "Renon",
+          "url": "https://www.twitch.tv/renonfps"
+        },
+        {
+          "name": "Aidan",
+          "url": "https://twitch.tv/aidanthedestroye"
+        },
+        {
+          "name": "Buds",
+          "url": "https://twitch.tv/buds"
+        }
+      ]
+    },
+    {
+      "name": "Infernus",
+      "tier": "S",
+      "note": "Infernus has potential for sure with new urn, curious to see how it plays out. B tier for now but can see A tier.",
+      "players": [
+        {
+          "name": "Buds",
+          "url": "https://www.twitch.tv/buds"
+        },
+        {
+          "name": "Poshypop",
+          "url": "https://www.twitch.tv/poshypop"
+        },
+        {
+          "name": "Renon",
+          "url": "https://www.twitch.tv/renonfps"
+        },
+        {
+          "name": "Zerggy",
+          "url": "https://www.twitch.tv/zerggyyyy"
+        },
+        {
+          "name": "Aidan",
+          "url": "https://twitch.tv/aidanthedestroye"
+        }
+      ]
+    },
+    {
+      "name": "Mina",
+      "tier": "S",
+      "note": "This hero will never be bad, mark my words #continueminahatred",
+      "players": [
+        {
+          "name": "Eido",
+          "url": "https://www.twitch.tv/eido"
+        },
+        {
+          "name": "Zerggy",
+          "url": "https://www.twitch.tv/zerggyyyy"
+        },
+        {
+          "name": "Aidan",
+          "url": "https://twitch.tv/aidanthedestroye"
+        },
+        {
+          "name": "Cosmetical",
+          "url": "https://www.twitch.tv/cosmeticall"
+        }
+      ]
+    },
+    {
+      "name": "Paige",
+      "tier": "S",
+      "note": "Worst hero in the game, pls buff Yoshi thank you",
+      "players": [
+        {
+          "name": "Piggy",
+          "url": "https://www.twitch.tv/piggyxdd"
+        },
+        {
+          "name": "NKD",
+          "url": "https://www.twitch.tv/nkd_dl"
+        },
+        {
+          "name": "Division",
+          "url": "https://www.twitch.tv/divisiondl"
+        }
+      ]
+    },
+    {
+      "name": "Pocket",
+      "tier": "S",
+      "note": "Pocket -1s cloak nothing changed thanks Yoshi",
+      "players": [
+        {
+          "name": "Eido",
+          "url": "https://www.twitch.tv/eido"
+        },
+        {
+          "name": "Dew",
+          "url": "https://twitch.tv/dewamoon"
+        },
+        {
+          "name": "Cosmetical",
+          "url": "https://www.twitch.tv/cosmeticall"
+        }
+      ]
+    },
+    {
+      "name": "Abrams",
+      "tier": "A",
+      "note": "Abrams is REALLY strong and would be S+ tier if it weren't for his laning stage. Abrams' lane is pretty meh, which keeps in S tier IMO.",
+      "players": [
+        {
+          "name": "Lystic",
+          "url": "https://www.twitch.tv/lystic_"
+        },
+        {
+          "name": "Lonaw",
+          "url": "https://www.twitch.tv/lonawdl"
+        }
+      ]
+    },
+    {
+      "name": "Billy",
+      "tier": "A",
+      "note": "Billy is very strong at urn, very strong at midboss, very solid laning stage - basically feels like a slightly better Abrams with good laning stage.",
+      "players": [
+        {
+          "name": "Metro",
+          "url": "https://www.twitch.tv/metro"
+        }
+      ]
+    },
+    {
+      "name": "The Doorman",
+      "tier": "A",
+      "note": "Extremely powerful bells of doom and infinite doors",
+      "players": [
+        {
+          "name": "Piggy",
+          "url": "https://www.twitch.tv/piggyxdd"
+        },
+        {
+          "name": "Division",
+          "url": "https://www.twitch.tv/divisiondl"
+        }
+      ]
+    },
+    {
+      "name": "Drifter",
+      "tier": "A",
+      "note": "Teamfight meta seems to be quite bad for drifter",
+      "players": [
+        {
+          "name": "Xera",
+          "url": "https://www.twitch.tv/xera"
+        }
+      ]
+    },
+    {
+      "name": "Dynamo",
+      "tier": "A",
+      "note": "I would say the hero still has a crazy ultimate for midboss, but it's not anywhere as good for KOTH urn and Dynamo has felt pretty easy to win against in my games.",
+      "players": [
+        {
+          "name": "KennKan",
+          "url": "https://www.twitch.tv/kennkan"
+        }
+      ]
+    },
+    {
+      "name": "Holliday",
+      "tier": "A",
+      "note": "She got nerfed significantly, putting her at S tier but definitely A tier if you're not good at her.",
+      "players": [
+        {
+          "name": "Saiah",
+          "url": "https://www.twitch.tv/hsaiah"
+        },
+        {
+          "name": "Xera",
+          "url": "https://twitch.tv/Xera"
+        },
+        {
+          "name": "Hoot",
+          "url": "https://twitch.tv/hootdl"
+        }
+      ]
+    },
+    {
+      "name": "Kelvin",
+      "tier": "A",
+      "note": "Extremely powerful kit in teamfights which seem to be reigning supreme in current meta.",
+      "players": [
+        {
+          "name": "Piggy",
+          "url": "https://www.twitch.tv/piggyxdd"
+        },
+        {
+          "name": "NKD",
+          "url": "https://www.twitch.tv/nkd_dl"
+        },
+        {
+          "name": "Incon",
+          "url": "https://twitch.tv/Incon"
+        }
+      ]
+    },
+    {
+      "name": "Lady Geist",
+      "tier": "A",
+      "note": "Massive dmg output, extremely hard to kill, requires a lot of coordination to shut down. Gun Geist primarily.",
+      "players": [
+        {
+          "name": "Deathy",
+          "url": "https://www.twitch.tv/DeathyDL"
+        }
+      ]
+    },
+    {
+      "name": "Lash",
+      "tier": "A",
+      "note": "THE LASH IS BACK. (The Lash is not back)",
+      "players": [
+        {
+          "name": "Deathy",
+          "url": "https://www.twitch.tv/DeathyDL"
+        }
+      ]
+    },
+    {
+      "name": "McGinnis",
+      "tier": "A",
+      "note": "Putting McGinnis S tier, she's probably A tier but I hate her with all of my heart and soul, remove turrets from gaming, thank you",
+      "players": []
+    },
+    {
+      "name": "Mirage",
+      "tier": "A",
+      "note": "More objectives on the map = Mirage is better",
+      "players": [
+        {
+          "name": "Buds",
+          "url": "https://www.twitch.tv/buds"
+        },
+        {
+          "name": "Poshypop",
+          "url": "https://www.twitch.tv/poshypop"
+        }
+      ]
+    },
+    {
+      "name": "Paradox",
+      "tier": "A",
+      "note": "Paradox is good, not crazy. A lot of heroes are very tanky which makes a more ult focused Paradox build worse. Better than last patch for sure.",
+      "players": [
+        {
+          "name": "Saiah",
+          "url": "https://www.twitch.tv/hsaiah"
+        },
+        {
+          "name": "Incon",
+          "url": "https://twitch.tv/Incon"
+        },
+        {
+          "name": "Goober",
+          "url": "https://twitch.tv/goober70"
+        }
+      ]
+    },
+    {
+      "name": "Shiv",
+      "tier": "A",
+      "note": "Unsure about Shiv's exact placement, but A/S tier seems fair if you are good at him. Definitely way less oppressive since the nerfs but still very very scary.",
+      "players": [
+        {
+          "name": "Deathy",
+          "url": "https://www.twitch.tv/DeathyDL"
+        },
+        {
+          "name": "AVG",
+          "url": "https://www.twitch.tv/avgdl"
+        },
+        {
+          "name": "Vegas",
+          "url": "https://twitch.tv/vegas"
+        },
+        {
+          "name": "Lomein",
+          "url": "https://twitch.tv/lomeine"
+        }
+      ]
+    },
+    {
+      "name": "Venator",
+      "tier": "A",
+      "note": "Solid hero, grenades do a lot of damage and great anti-heal, ult melts people, but definitely has weaknesses (gets kited, metal skin, disarm, etc.).",
+      "players": []
+    },
+    {
+      "name": "Vindicta",
+      "tier": "A",
+      "note": "This hero is a big question mark for me. In a meta where Grey Talon will shine, I struggle to see Vindicta doing super well. At the same time, Gun Vindicta stonks are rising significantly. We'll see.",
+      "players": [
+        {
+          "name": "Aidan",
+          "url": "https://www.twitch.tv/aidanthedestroye"
+        }
+      ]
+    },
+    {
+      "name": "Viscous",
+      "tier": "A",
+      "note": "The viscous mafia will convince you that this hero is bad because it can't 1 shot you with the ball combo, however if you are a free thinker you will realize Viscous has the best save ability in the game (cube, 11s cd with CDR btw), and also does absurd damage still.",
+      "players": [
+        {
+          "name": "Goober",
+          "url": "https://www.twitch.tv/goober70"
+        },
+        {
+          "name": "Vegas",
+          "url": "https://www.twitch.tv/vegas"
+        },
+        {
+          "name": "Lomein",
+          "url": "https://www.twitch.tv/lomeine"
+        }
+      ]
+    },
+    {
+      "name": "Vyper",
+      "tier": "A",
+      "note": "Bumping Vyper to S tier, I'm seeing a lot of strong performances on the hero. Could be wrong but definitely feels like Vyper stonks are up.",
+      "players": [
+        {
+          "name": "Crayon",
+          "url": "https://twitch.tv/crayon_fps"
+        },
+        {
+          "name": "TBIRD",
+          "url": "https://www.twitch.tv/tblrd"
+        }
+      ]
+    },
+    {
+      "name": "Wraith",
+      "tier": "A",
+      "note": "The Joker no longer bouncing is a huge deal for Wraith. I think she's still strong but much more manageable now.",
+      "players": [
+        {
+          "name": "Xera",
+          "url": "https://www.twitch.tv/Xera"
+        },
+        {
+          "name": "Metro",
+          "url": "https://www.twitch.tv/Metro"
+        },
+        {
+          "name": "Poshypop",
+          "url": "https://www.twitch.tv/poshypop"
+        }
+      ]
+    },
+    {
+      "name": "Ivy",
+      "tier": "B",
+      "note": "I think it's a very good patch for Ivy, she is very flexible and can run a more damage focused build or spirit focused and have tons of impact. She feels very strong.",
+      "players": [
+        {
+          "name": "Wander",
+          "url": "https://www.twitch.tv/wanderdl"
+        },
+        {
+          "name": "Piggy",
+          "url": "https://twitch.tv/piggyxdd"
+        }
+      ]
+    },
+    {
+      "name": "Seven",
+      "tier": "B",
+      "note": "Seven is probably still quite strong especially at lower ranks, so don't be discouraged from playing him.",
+      "players": [
+        {
+          "name": "Zerggy",
+          "url": "https://www.twitch.tv/zerggyyyy"
+        },
+        {
+          "name": "Poshypop",
+          "url": "https://www.twitch.tv/poshypop"
+        },
+        {
+          "name": "Shawbh",
+          "url": "https://www.twitch.tv/shawbh"
+        }
+      ]
+    },
+    {
+      "name": "Silver",
+      "tier": "B",
+      "note": "Silver got hurt a lot by the CD change to her ult, BUT her power is still crazy when she uses ultimate. I think she's solid but definitely way less overwhelming.",
+      "players": []
+    },
+    {
+      "name": "Victor",
+      "tier": "B",
+      "note": "Gun Victor got buffed, seeing a lot more people invest in gun.",
+      "players": [
+        {
+          "name": "Lystic",
+          "url": "https://www.twitch.tv/lystic_"
+        },
+        {
+          "name": "Lomein",
+          "url": "https://www.twitch.tv/lomeine"
+        }
+      ]
+    },
+    {
+      "name": "Baba",
+      "tier": "C",
+      "note": null,
+      "players": []
+    },
+    {
+      "name": "Deadman Danny",
+      "tier": "C",
+      "note": null,
+      "players": []
+    },
+    {
+      "name": "Graves",
+      "tier": "C",
+      "note": "I think in competitive play she is very abusable, but for average matchmaking she is AT LEAST a solid A, and a lot of people underrate her because her impact is not felt as much when you are playing her.",
+      "players": []
+    },
+    {
+      "name": "Solomon",
+      "tier": "C",
+      "note": null,
+      "players": []
+    },
+    {
+      "name": "Violet",
+      "tier": "C",
+      "note": null,
+      "players": []
+    },
+    {
+      "name": "Warden",
+      "tier": "C",
+      "note": "Gun warden VERY strong, DO NOT PLAY ULT WARDEN INTO DOORMAN (DO NOT ATTEMPT).",
+      "players": [
+        {
+          "name": "Ranger",
+          "url": "https://www.twitch.tv/rangerns"
+        },
+        {
+          "name": "Deathy",
+          "url": "https://twitch.tv/deathyDL"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "_about": "Sources for the Home screen. Edit freely: add/remove creators (YouTube channel IDs start with UC; find one in the channel page's share/about info), change groups, or add links. Creators were picked on 2026-10-17 from YouTube searches for Deadlock guides/patches/gameplay and checked to be mostly-Deadlock channels that posted that week.",
+  "official": {
+    "steam_app_id": 1422450,
+    "links": [
+      {"label": "Steam store page", "url": "https://store.steampowered.com/app/1422450/", "kind": "steam"},
+      {"label": "Official news & patch notes (Steam)", "url": "https://store.steampowered.com/news/app/1422450", "kind": "news"},
+      {"label": "Official forums (patch notes, feedback)", "url": "https://forums.playdeadlock.com/", "kind": "forum"},
+      {"label": "playdeadlock.com", "url": "https://www.playdeadlock.com/", "kind": "web"},
+      {"label": "Steam community hub", "url": "https://steamcommunity.com/app/1422450", "kind": "steam"}
+    ],
+    "note": "Valve doesn't run a confirmed Deadlock X/Twitter, Instagram or YouTube account; Steam news and the forums are the official channels."
+  },
+  "community": [
+    {"label": "Deadlock Wiki", "url": "https://deadlock.wiki/"}
+  ],
+  "groups": {
+    "guides": "Guides & coaching",
+    "news": "Patches & news",
+    "gameplay": "Gameplay & highlights",
+    "pro": "Pro POVs"
+  },
+  "creators": [
+    {"name": "Deathy", "group": "guides", "youtube": "UCj929zzQbCYGBAUX0Tod4Eg", "handle": "@Deathy", "twitch": "https://twitch.tv/deathydl"},
+    {"name": "Metro Deadlock", "group": "guides", "youtube": "UCTBVz7OyOys42IVG7VU-8sw", "handle": "@MetroDeadlock", "twitch": "https://www.twitch.tv/metro"},
+    {"name": "Shotty", "group": "guides", "youtube": "UCHp2wNAk3cOzgtksJPG2sQQ", "handle": "@Coach_Shotty"},
+    {"name": "Paz", "group": "guides", "youtube": "UCPYJLrKiUU8u4JeZ-QmETNg", "handle": "@PAZswagger"},
+    {"name": "Natan", "group": "guides", "youtube": "UCl3_h_u4CvjEhTJaOBfOEmw", "handle": "@NatanDeadlock"},
+    {"name": "Ansonex", "group": "guides", "youtube": "UCPsKf58pooyd18RviFdQHpA", "handle": "@AnsonexDL"},
+    {"name": "Heresy", "group": "guides", "youtube": "UCrOGO8oQ0_9LQRfbIGKg1Ow", "handle": "@HERESYdl"},
+    {"name": "Gart", "group": "guides", "youtube": "UC23NN-VM1pHbOqsoyWuVRCg", "handle": "@Gartlock"},
+    {"name": "Poshypop", "group": "guides", "youtube": "UC2vjSA6XOMUtAp72h_EelCA", "handle": "@poshypop", "twitch": "https://www.twitch.tv/poshypop"},
+    {"name": "Dead Air", "group": "news", "youtube": "UCG-rArVl2OSWx11ho_Nc6CA", "handle": "@DeadlockAir"},
+    {"name": "AndrewChicken", "group": "news", "youtube": "UC8Vvw6TlMX_LdakhoFT_Etg", "handle": "@AndrewChicken"},
+    {"name": "DuckFilms", "group": "news", "youtube": "UCtHJA3hcQiBEi2DcXhsX0Tw", "handle": "@DuckFilmstv"},
+    {"name": "Lumpyish", "group": "news", "youtube": "UCnHR63FtG_-gJ5mP2hKY_PA", "handle": "@LumpyishYT"},
+    {"name": "Eido", "group": "gameplay", "youtube": "UCLS1nZT0SEqZcEWKYAllFRg", "handle": "@Eidorian510", "twitch": "https://www.twitch.tv/eido"},
+    {"name": "Lomein", "group": "gameplay", "youtube": "UCptyF2rTbSesjpX5bLNPkXw", "handle": "@lomeinDL", "twitch": "https://www.twitch.tv/lomeine"},
+    {"name": "Vegas", "group": "gameplay", "youtube": "UCSpb3fEQvDvxqE6yZCuOrMw", "handle": "@VegasDL", "twitch": "https://www.twitch.tv/vegas"},
+    {"name": "Zerggy", "group": "gameplay", "youtube": "UCTKWlp5ndW59BUGANtV-DDA", "handle": "@Zerggyyyy", "twitch": "https://www.twitch.tv/zerggyyyy"},
+    {"name": "Noizeeh", "group": "gameplay", "youtube": "UCvLnLNujlUbE2V3g4hmm2mg", "handle": "@Noizeeh"},
+    {"name": "Mast", "group": "gameplay", "youtube": "UCU0oLTV2RO-l4uUkQVy2TvA", "handle": "@MastYT"},
+    {"name": "DattoDoesDeadlock", "group": "gameplay", "youtube": "UCOnels9vjzW2gIyCi4HVEQg", "handle": "@DattoDoesDeadlock"},
+    {"name": "Cursed Apple POVs", "group": "pro", "youtube": "UCvZ3bQAnjErAydmiXJ-g1OA", "handle": "@DeadlockCAPOVs"},
+    {"name": "Deadlock Pro Gameplay", "group": "pro", "youtube": "UCr6cJRQ6EBchbTI-NlLBwww", "handle": "@ProGameplayDeadlock"}
+  ]
+}

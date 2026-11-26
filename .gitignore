@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Personal data the app writes on your PC (phone key, Steam ID, your imports, your match history)
+data/settings.json
+data/settings.tmp
+data/imported_builds.json
+data/players/
+data/cache/
+data/logs/
+
+# Raw API downloads (recreated by scripts/fetch_game_data.py), except the three the app reads
+data/raw/deadlock-api/*
+!data/raw/deadlock-api/items.json
+!data/raw/deadlock-api/heroes.json
+!data/raw/deadlock-api/patches.json
+
+# Stream Deck build tools and logs
+streamdeck/node_modules/
+streamdeck/com.deadlocktrainer.remote.sdPlugin/logs/
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# .exe build output (scripts/build_exe.py); the .exe goes on GitHub Releases, not in the repo
+/build/
+/dist/

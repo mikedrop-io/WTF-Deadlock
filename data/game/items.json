@@ -1,0 +1,3719 @@
+[
+  {
+    "id": 3776945997,
+    "class_name": "upgrade_extra_charge",
+    "name": "Extra Charge",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "Charges",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
+    "match_stats": {
+      "matches": 9335812,
+      "win_rate": 0.5056
+    }
+  },
+  {
+    "id": 968099481,
+    "class_name": "upgrade_improved_spirit",
+    "name": "Extra Spirit",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "MoreSpirit",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
+    "match_stats": {
+      "matches": 13752872,
+      "win_rate": 0.5044
+    }
+  },
+  {
+    "id": 2462046703,
+    "class_name": "upgrade_goose_egg",
+    "name": "Golden Goose Egg",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Gain souls over time, as long as you are alive.",
+    "active": "Hatch the egg, gaining souls and permanent buffs.\n\nThe value of the egg grows the longer you hold onto it.\n\nGain a permanent buff per 80 Souls accrued when hatched.",
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/goose_egg.webp",
+    "match_stats": {
+      "matches": 597452,
+      "win_rate": 0.4809
+    }
+  },
+  {
+    "id": 1998374645,
+    "class_name": "upgrade_magic_burst",
+    "name": "Mystic Burst",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Charges up over time with \n\n\n\n\n\nbonus spirit damage, causing abilities dealing more than 80 damage to deal additional damage.",
+    "active": null,
+    "shop_group": "BurstDamage",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp",
+    "match_stats": {
+      "matches": 9247407,
+      "win_rate": 0.4865
+    }
+  },
+  {
+    "id": 754480263,
+    "class_name": "upgrade_magic_reach",
+    "name": "Mystic Expansion",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Imbue an ability to increase its range and effect radius.",
+    "active": null,
+    "shop_group": "SpiritRange",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+    "match_stats": {
+      "matches": 10142368,
+      "win_rate": 0.5095
+    }
+  },
+  {
+    "id": 1439347412,
+    "class_name": "upgrade_mystic_regeneration",
+    "name": "Mystic Regeneration",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Dealing \n\n\n\n\n\nspirit damage to enemy Heroes grants you Bonus \n\n\n\nregeneration. Stacks when dealing damage to different heroes.",
+    "active": null,
+    "shop_group": "MiscSpirit",
+    "in_main_shop": true,
+    "filters": [
+      "regen"
+    ],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_regen.webp",
+    "match_stats": {
+      "matches": 4453459,
+      "win_rate": 0.4962
+    }
+  },
+  {
+    "id": 2922054143,
+    "class_name": "upgrade_withering_whip",
+    "name": "Rusted Barrel",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Target an enemy to reduce their Fire Rate and Bullet Resistance.",
+    "active": null,
+    "shop_group": "AntiGun",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rusted_barrel.webp",
+    "match_stats": {
+      "matches": 476759,
+      "win_rate": 0.4477
+    }
+  },
+  {
+    "id": 465043967,
+    "class_name": "upgrade_acolytes_glove",
+    "name": "Spirit Strike",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "When you perform a Light or Heavy Melee attack against a hero, deal extra \n\n\n\n\n\nspirit damage with the attack and reduce the target's Spirit Resist.\n\nCooldown is 2x longer for Light Melee hits.",
+    "active": null,
+    "shop_group": "MeleeSpirit",
+    "in_main_shop": true,
+    "filters": [
+      "melee"
+    ],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_strike.webp",
+    "match_stats": {
+      "matches": 4088915,
+      "win_rate": 0.4937
+    }
+  },
+  {
+    "id": 1150006784,
+    "class_name": "upgrade_arcane_surge",
+    "name": "Arcane Surge",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "After you Dash-Jump, the next ability you use within 7s will have bonus Range, Duration, and Spirit Power.",
+    "active": null,
+    "shop_group": "SpiritRange",
+    "in_main_shop": true,
+    "filters": [
+      "jump_and_dash"
+    ],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/arcane_surge.webp",
+    "match_stats": {
+      "matches": 2529029,
+      "win_rate": 0.5234
+    }
+  },
+  {
+    "id": 2971868509,
+    "class_name": "upgrade_bullet_resist_shredder",
+    "name": "Bullet Resist Shredder",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Reduces Bullet Resist on enemies when you deal \n\n\n\n\n\nspirit damage.",
+    "active": null,
+    "shop_group": "MiscSpirit",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/bullet_resist_shredder.webp",
+    "match_stats": {
+      "matches": 2952387,
+      "win_rate": 0.5091
+    }
+  },
+  {
+    "id": 1976391348,
+    "class_name": "upgrade_cold_front",
+    "name": "Cold Front",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Release an expanding ice blast that deals \n\n\n\n\n\nspirit damage and Slows targets it hits.",
+    "active": null,
+    "shop_group": "Actives",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/cold_front.webp",
+    "match_stats": {
+      "matches": 2528435,
+      "win_rate": 0.485
+    }
+  },
+  {
+    "id": 380806748,
+    "class_name": "upgrade_magic_tempo",
+    "name": "Compress Cooldown",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Imbue an ability to reduce its Cooldown.",
+    "active": null,
+    "shop_group": "Cooldown",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp",
+    "match_stats": {
+      "matches": 9008317,
+      "win_rate": 0.5123
+    }
+  },
+  {
+    "id": 2951612397,
+    "class_name": "upgrade_arcane_extension",
+    "name": "Duration Extender",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Imbue an ability to increase its Duration.",
+    "active": null,
+    "shop_group": "Duration",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/duration_extender.webp",
+    "match_stats": {
+      "matches": 5129529,
+      "win_rate": 0.5274
+    }
+  },
+  {
+    "id": 7409189,
+    "class_name": "upgrade_soaring_spirit",
+    "name": "Improved Spirit",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "MoreSpirit",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+    "match_stats": {
+      "matches": 13035465,
+      "win_rate": 0.5023
+    }
+  },
+  {
+    "id": 1102081447,
+    "class_name": "upgrade_magic_slow",
+    "name": "Mystic Slow",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "When the target takes \n\n\n\n\n\nspirit damage, they have their Move Speed reduced.",
+    "active": null,
+    "shop_group": "SlowingMagic",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_slow.webp",
+    "match_stats": {
+      "matches": 1224361,
+      "win_rate": 0.5162
+    }
+  },
+  {
+    "id": 2081037738,
+    "class_name": "upgrade_magic_vulnerability",
+    "name": "Mystic Vulnerability",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "When an enemy takes \n\n\n\n\n\nspirit damage, they have their spirit resist reduced.",
+    "active": null,
+    "shop_group": "MagicVulnerability",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_vulnerability.webp",
+    "match_stats": {
+      "matches": 6246316,
+      "win_rate": 0.5266
+    }
+  },
+  {
+    "id": 84321454,
+    "class_name": "upgrade_quick_silver",
+    "name": "Quicksilver Reload",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your imbued ability charges up over time with \n\n\n\n\n\nbonus spirit damage, \n\n\nbonus fire rate, and reloads bullets on use.",
+    "active": null,
+    "shop_group": "BurstDamage",
+    "in_main_shop": true,
+    "filters": [
+      "weapon_ammo"
+    ],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/quicksilver_reload.webp",
+    "match_stats": {
+      "matches": 4863063,
+      "win_rate": 0.4957
+    }
+  },
+  {
+    "id": 1813726886,
+    "class_name": "upgrade_containment",
+    "name": "Slowing Hex",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Slows movement of enemy target. Also Silences their movement-based items and abilities.\nIncreases the target's gravity.\nDoes not affect target's stamina usage.",
+    "active": null,
+    "shop_group": "CrownControl",
+    "in_main_shop": true,
+    "filters": [
+      "status_grounded"
+    ],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/slowing_hex.webp",
+    "match_stats": {
+      "matches": 2572968,
+      "win_rate": 0.4899
+    }
+  },
+  {
+    "id": 1219329868,
+    "class_name": "upgrade_spirit_sap",
+    "name": "Spirit Sap",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Target an enemy to reduce their Spirit Resist and Spirit Power.",
+    "active": null,
+    "shop_group": "Actives",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_sap.webp",
+    "match_stats": {
+      "matches": 546469,
+      "win_rate": 0.4756
+    }
+  },
+  {
+    "id": 1925087134,
+    "class_name": "upgrade_suppressor",
+    "name": "Suppressor",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "When you deal \n\n\n\n\n\nspirit damage to enemies, you also reduce their Fire Rate.",
+    "active": null,
+    "shop_group": "SlowingMagic",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/suppressor.webp",
+    "match_stats": {
+      "matches": 1176669,
+      "win_rate": 0.4989
+    }
+  },
+  {
+    "id": 3144988365,
+    "class_name": "upgrade_rupture",
+    "name": "Decay",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Inflict damage over time to a target, dealing damage based on their current health.\nDecay's damage is non-lethal and does not apply item procs.",
+    "active": null,
+    "shop_group": "Actives",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/decay.webp",
+    "match_stats": {
+      "matches": 395606,
+      "win_rate": 0.4707
+    }
+  },
+  {
+    "id": 2061878743,
+    "class_name": "upgrade_greater_withering_whip",
+    "name": "Disarming Hex",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Disarms enemy target and reduces their Bullet Resist.",
+    "active": null,
+    "shop_group": "AntiGun",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/disarming_hex.webp",
+    "match_stats": {
+      "matches": 474223,
+      "win_rate": 0.4116
+    }
+  },
+  {
+    "id": 1193964439,
+    "class_name": "upgrade_tech_range",
+    "name": "Greater Expansion",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Increases the range and effect radius of your abilities and items.",
+    "active": null,
+    "shop_group": "SpiritRange",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
+    "match_stats": {
+      "matches": 8340257,
+      "win_rate": 0.5212
+    }
+  },
+  {
+    "id": 1254091416,
+    "class_name": "upgrade_target_stun",
+    "name": "Knockdown",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Apply a Stun after 2s. Stun duration is increased against airborne targets.\n\nIncreases the target's gravity for the duration of the stun.",
+    "active": null,
+    "shop_group": "CrownControl",
+    "in_main_shop": true,
+    "filters": [
+      "status_grounded"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/knockdown.webp",
+    "match_stats": {
+      "matches": 1219200,
+      "win_rate": 0.4779
+    }
+  },
+  {
+    "id": 2947183272,
+    "class_name": "upgrade_resonant_healing",
+    "name": "Radiant Regeneration",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Heal and gain bonus Movement Speed for a short duration when you cast an ability.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [
+      "regen"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/radiant_regeneration.webp",
+    "match_stats": {
+      "matches": 4287788,
+      "win_rate": 0.5027
+    }
+  },
+  {
+    "id": 787198704,
+    "class_name": "upgrade_rapid_recharge",
+    "name": "Rapid Recharge",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "Charges",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
+    "match_stats": {
+      "matches": 7700342,
+      "win_rate": 0.5092
+    }
+  },
+  {
+    "id": 619484391,
+    "class_name": "upgrade_targeted_silence",
+    "name": "Silence Wave",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Launch an expanding projectile which Silences enemies for a short duration and deals impact damage. \n\nSilence does not interrupt channeling abilities.",
+    "active": null,
+    "shop_group": "Actives",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/silence_glyph.webp",
+    "match_stats": {
+      "matches": 217867,
+      "win_rate": 0.4585
+    }
+  },
+  {
+    "id": 3190916303,
+    "class_name": "upgrade_spirit_snatch",
+    "name": "Spirit Snatch",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "When you perform a Light or Heavy Melee attack against a hero, the attack deals extra \n\n\n\n\n\nspirit damage and steals Spirit Resist and Spirit Power.\n\nEffects are reduced by 30% for Light Melee hits.",
+    "active": null,
+    "shop_group": "MeleeSpirit",
+    "in_main_shop": true,
+    "filters": [
+      "spirit_vuln",
+      "spirit_damage_reduction"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_snatch.webp",
+    "match_stats": {
+      "matches": 4007001,
+      "win_rate": 0.502
+    }
+  },
+  {
+    "id": 3261353684,
+    "class_name": "upgrade_cooldown_reduction",
+    "name": "Superior Cooldown",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Reduces the Cooldown of your abilities.",
+    "active": null,
+    "shop_group": "Cooldown",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+    "match_stats": {
+      "matches": 10584754,
+      "win_rate": 0.5212
+    }
+  },
+  {
+    "id": 2717651715,
+    "class_name": "upgrade_imbued_duration_extender",
+    "name": "Superior Duration",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Increases the duration of your abilities and items.",
+    "active": null,
+    "shop_group": "Duration",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
+    "match_stats": {
+      "matches": 6266519,
+      "win_rate": 0.5336
+    }
+  },
+  {
+    "id": 1292979587,
+    "class_name": "upgrade_magic_storm",
+    "name": "Surge of Power",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Imbue an ability with permanent Spirit Power. When that ability is used, gain bonus Move Speed and maintain full speed while attacking.",
+    "active": null,
+    "shop_group": "MoreSpirit",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/surge_of_power.webp",
+    "match_stats": {
+      "matches": 3301989,
+      "win_rate": 0.5164
+    }
+  },
+  {
+    "id": 2121044373,
+    "class_name": "upgrade_magic_shock",
+    "name": "Tankbuster",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Charges up over time with \n\n\n\n\n\nbonus spirit damage, causing abilities dealing more than 165 damage to deal additional damage. Ignores Spirit Resistance.",
+    "active": null,
+    "shop_group": "BurstDamage",
+    "in_main_shop": true,
+    "filters": [
+      "spirit_additional_damage_pct"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
+    "match_stats": {
+      "matches": 8963455,
+      "win_rate": 0.493
+    }
+  },
+  {
+    "id": 395944548,
+    "class_name": "upgrade_tech_damage_pulse",
+    "name": "Torment Pulse",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Periodically deals \n\n\n\n\n\nspirit damage to the closest two enemies nearby.",
+    "active": null,
+    "shop_group": "MiscSpirit",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/torment_pulse.webp",
+    "match_stats": {
+      "matches": 3726867,
+      "win_rate": 0.5256
+    }
+  },
+  {
+    "id": 3812615317,
+    "class_name": "upgrade_arctic_blast",
+    "name": "Arctic Blast",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Release an expanding ice blast that deals \n\n\n\n\n\nspirit damage, Freezing and then Slowing targets it hits.\n\nSlowed targets have their stamina regen frozen",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [
+      "status_immobilize",
+      "mobility_reduction"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/arctic_blast.webp",
+    "match_stats": {
+      "matches": 1206170,
+      "win_rate": 0.5301
+    }
+  },
+  {
+    "id": 2519598785,
+    "class_name": "upgrade_boundless_spirit",
+    "name": "Boundless Spirit",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "MoreSpirit",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+    "match_stats": {
+      "matches": 9276586,
+      "win_rate": 0.5364
+    }
+  },
+  {
+    "id": 2617435668,
+    "class_name": "upgrade_glitch",
+    "name": "Cursed Relic",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Curses an enemy - interrupting, Silencing, Disarming, and preventing item usage. Removes all non-ultimate buffs.\n\nYour own Damage Output is reduced for the duration.",
+    "active": null,
+    "shop_group": "Actives",
+    "in_main_shop": true,
+    "filters": [
+      "status_curse"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/curse.webp",
+    "match_stats": {
+      "matches": 822247,
+      "win_rate": 0.5004
+    }
+  },
+  {
+    "id": 630839635,
+    "class_name": "upgrade_ability_power_shard",
+    "name": "Echo Shard",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": null,
+    "active": "Reset the cooldown of the imbued non-ultimate ability.\n\nThis item's cooldown is increased by the cooldown of the imbued ability.",
+    "shop_group": "Cooldown",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/echo_shard.webp",
+    "match_stats": {
+      "matches": 1105420,
+      "win_rate": 0.5473
+    }
+  },
+  {
+    "id": 3005970438,
+    "class_name": "upgrade_escalating_exposure",
+    "name": "Escalating Exposure",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Dealing \n\n\n\n\n\nspirit damage applies a stacking Spirit Amp that increases your \n\n\n\n\n\nspirit damage to the target.",
+    "active": null,
+    "shop_group": "MagicVulnerability",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/escalating_exposure.webp",
+    "match_stats": {
+      "matches": 5235047,
+      "win_rate": 0.5597
+    }
+  },
+  {
+    "id": 2533252781,
+    "class_name": "upgrade_self_bubble",
+    "name": "Ethereal Shift",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Instantly enter a void state and become Invulnerable for a short duration.",
+    "active": null,
+    "shop_group": "Actives",
+    "in_main_shop": true,
+    "filters": [
+      "anti_cc",
+      "invulnerability"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/ethereal_shift.webp",
+    "match_stats": {
+      "matches": 557408,
+      "win_rate": 0.5702
+    }
+  },
+  {
+    "id": 2142980412,
+    "class_name": "upgrade_focus_lens",
+    "name": "Focus Lens",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Target an enemy to Silence them. A portion of all damage dealt during the silence gets applied to the target when the silence wears off.",
+    "active": null,
+    "shop_group": "Actives",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/focus_lens.webp",
+    "match_stats": {
+      "matches": 294498,
+      "win_rate": 0.5331
+    }
+  },
+  {
+    "id": 493591231,
+    "class_name": "upgrade_ultimate_burst",
+    "name": "Lightning Scroll",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Damage from your ultimate applies a \n\n\n\n\n\n\n\n\n\n\n\n\nstun and deals \n\n\n\n\n\nbonus spirit damage after a short delay.",
+    "active": null,
+    "shop_group": "BurstDamage",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/lightning_scroll.webp",
+    "match_stats": {
+      "matches": 765240,
+      "win_rate": 0.5498
+    }
+  },
+  {
+    "id": 2800629741,
+    "class_name": "upgrade_magic_carpet",
+    "name": "Magic Carpet",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Summon a Magic Carpet that will fly you away. While flying you are immune to slows and doing any action will dismiss the carpet. \nCannot use abilities while the carpet is being summoned.",
+    "active": null,
+    "shop_group": "Duration",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/magic_carpet.webp",
+    "match_stats": {
+      "matches": 312496,
+      "win_rate": 0.5699
+    }
+  },
+  {
+    "id": 3919289022,
+    "class_name": "upgrade_ethereal_bullets",
+    "name": "Mercurial Magnum",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your imbued ability charges up over time with \n\n\n\n\n\nbonus spirit damage, \n\n\nbonus fire rate, and reloads bullets on use. Until your next reload, your bullets deal \n\n\n\n\n\nbonus spirit damage based on your Spirit Power.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mercurial_magnum.webp",
+    "match_stats": {
+      "matches": 2465873,
+      "win_rate": 0.5336
+    }
+  },
+  {
+    "id": 3577481646,
+    "class_name": "upgrade_mystic_reverb",
+    "name": "Mystic Reverb",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "SlowingMagic",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reverb.webp",
+    "match_stats": {
+      "matches": 2437810,
+      "win_rate": 0.5662
+    }
+  },
+  {
+    "id": 677738769,
+    "class_name": "upgrade_ability_refresher",
+    "name": "Refresher",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Reset the cooldown of all your abilities and restore all your charges.",
+    "active": null,
+    "shop_group": "Actives",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/refresher.webp",
+    "match_stats": {
+      "matches": 1558628,
+      "win_rate": 0.5616
+    }
+  },
+  {
+    "id": 2417568017,
+    "class_name": "upgrade_discord",
+    "name": "Scourge",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Apply Spirit Resist, Debuff Resist and an aura on a friendly target that deals \n\n\n\n\n\ndamage to enemies proportional to their max health. Existing debuffs on the target are reduced.\nCan be self cast.",
+    "active": null,
+    "shop_group": "Actives",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/scourge.webp",
+    "match_stats": {
+      "matches": 838797,
+      "win_rate": 0.5799
+    }
+  },
+  {
+    "id": 343572757,
+    "class_name": "upgrade_spirit_burn",
+    "name": "Spirit Burn",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Dealing significant \n\n\n\n\n\nspirit damage to an enemy within 5s causes an explosion dealing damage and a burn to that enemy. While burning, enemies take damage over time and receive reduced healing.\nThe cooldown is per enemy, so each target can only be burned once per cooldown. Deals half-damage on non-heroes.",
+    "active": null,
+    "shop_group": "Duration",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
+    "match_stats": {
+      "matches": 4978113,
+      "win_rate": 0.5642
+    }
+  },
+  {
+    "id": 915014646,
+    "class_name": "upgrade_transcendent_cooldown",
+    "name": "Transcendent Cooldown",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Reduces the Cooldown of your abilities and items.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+    "match_stats": {
+      "matches": 6036956,
+      "win_rate": 0.5409
+    }
+  },
+  {
+    "id": 1152158042,
+    "class_name": "upgrade_aoe_root",
+    "name": "Vortex Web",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "press",
+    "is_active": true,
+    "passive": null,
+    "active": "Throw a vacuum grenade, pulling all enemies into a small area and applying Slowing Hex. \n\nAlt Cast to Target Unit Directly.",
+    "shop_group": "CrownControl",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/vortex_web.webp",
+    "match_stats": {
+      "matches": 632897,
+      "win_rate": 0.5237
+    }
+  },
+  {
+    "id": 2068250483,
+    "class_name": "upgrade_shivas_bracelet",
+    "name": "Frostbite Charm",
+    "slot": "spirit",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Imbued ability has its Cooldown reduced and gains Spirit Power. When the ability deals damage, freeze the target and apply bonus damage. \n\nCooldown is per target.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/frostbite.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 4050602737,
+    "class_name": "upgrade_patrons_blessing",
+    "name": "Mystic Conduit",
+    "slot": "spirit",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Provides yourself and allies with a powerful spirit focused aura. Has reduced values on allies.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/patrons_blessing.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 2054088113,
+    "class_name": "upgrade_mystical_piano",
+    "name": "Mystical Piano",
+    "slot": "spirit",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "press",
+    "is_active": true,
+    "passive": "After a short delay, enemies in the target area will be stunned and have their stamina depleted. After the stun they will be temporarily dazed.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/mystical_piano.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 424779525,
+    "class_name": "upgrade_omnicharge_pendant",
+    "name": "Omnicharge Signet",
+    "slot": "spirit",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Imbue any active non-ultimate ability with Bonus Ability Charges. Already charged abilities receive more bonus charges.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/omnicharge_pendant.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 1132564516,
+    "class_name": "upgrade_prism_blast",
+    "name": "Prism Blast",
+    "slot": "spirit",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "You enter a void state and become untargetable and invincible for a short duration, during which lasers blast out and rotate around you.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/prism_blast.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 4121584236,
+    "class_name": "upgrade_shrink_ray",
+    "name": "Shrink Ray",
+    "slot": "spirit",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Reduces Model Size and grants Move Speed to the target. Allows usage of tunnels in this mode. Can be self-cast.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/shrink_ray.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 1558545403,
+    "class_name": "upgrade_unstable_concoction",
+    "name": "Unstable Concoction",
+    "slot": "spirit",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Consume a concoction that grants you Unstoppable and increased speed, health, spirit and weapon damage. After a short duration you die and explode, stunning nearby enemies and dealing damage based on your maximum health. Dying this way reduces your respawn time by 50%.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/unstable_concoction.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 3633614685,
+    "class_name": "upgrade_health",
+    "name": "Extra Health",
+    "slot": "vitality",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "MoreHealth",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_health.webp",
+    "match_stats": {
+      "matches": 5875181,
+      "win_rate": 0.5124
+    }
+  },
+  {
+    "id": 2829638276,
+    "class_name": "upgrade_endurance",
+    "name": "Extra Regen",
+    "slot": "vitality",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "Revitalization",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
+    "match_stats": {
+      "matches": 9087952,
+      "win_rate": 0.5017
+    }
+  },
+  {
+    "id": 4139877411,
+    "class_name": "upgrade_improved_stamina",
+    "name": "Extra Stamina",
+    "slot": "vitality",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "MovementAndAgility",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
+    "match_stats": {
+      "matches": 7413223,
+      "win_rate": 0.4976
+    }
+  },
+  {
+    "id": 1672893796,
+    "class_name": "upgrade_grit",
+    "name": "Grit",
+    "slot": "vitality",
+    "tier": 1,
+    "cost": 800,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Gain a Barrier for a short duration.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/grit.webp",
+    "match_stats": {
+      "matches": 4565326,
+      "win_rate": 0.5064
+    }
+  },
+  {
+    "id": 1710079648,
+    "class_name": "upgrade_health_stimpak",
+    "name": "Healing Rite",
+    "slot": "vitality",
+    "tier": 1,
+    "cost": 800,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Grant Regen and Sprint Speed to the target. Gets dispelled if you take damage from enemy players or objectives. Can be self-cast.",
+    "active": null,
+    "shop_group": "Healing",
+    "in_main_shop": true,
+    "filters": [
+      "regen"
+    ],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_rite.webp",
+    "match_stats": {
+      "matches": 1742681,
+      "win_rate": 0.4966
+    }
+  },
+  {
+    "id": 1437614329,
+    "class_name": "upgrade_lifestrike_gauntlets",
+    "name": "Melee Lifesteal",
+    "slot": "vitality",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your next Melee attack heals you. \n\nThis heal is 30% effective vs non-heroes. \nCooldown is 1.5x as long for Light Melee hits.",
+    "active": null,
+    "shop_group": "Melee",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/melee_lifesteal.webp",
+    "match_stats": {
+      "matches": 4033842,
+      "win_rate": 0.4879
+    }
+  },
+  {
+    "id": 4204808176,
+    "class_name": "upgrade_melee_rebuttal",
+    "name": "Rebuttal",
+    "slot": "vitality",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "On a successful Parry against an enemy Hero, Heal yourself for the damage parried and returns that damage to the target, and temporarily gain increased damage.",
+    "active": null,
+    "shop_group": "Melee",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/rebuttal.webp",
+    "match_stats": {
+      "matches": 837234,
+      "win_rate": 0.475
+    }
+  },
+  {
+    "id": 3399065363,
+    "class_name": "upgrade_sprint_booster",
+    "name": "Sprint Boots",
+    "slot": "vitality",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "MovementAndAgility",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
+    "match_stats": {
+      "matches": 8339477,
+      "win_rate": 0.5158
+    }
+  },
+  {
+    "id": 1235347618,
+    "class_name": "upgrade_regenerating_bullet_shield",
+    "name": "Battle Vest",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "While you are above 65% health, gain \n\n\n\n\n\nweapon damage and \n\n\nbonus fire rate.",
+    "active": null,
+    "shop_group": "BulletProtection",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/battle_vest.webp",
+    "match_stats": {
+      "matches": 2606959,
+      "win_rate": 0.4906
+    }
+  },
+  {
+    "id": 499683006,
+    "class_name": "upgrade_vampire",
+    "name": "Bullet Lifesteal",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "Lifesteal",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_lifesteal.webp",
+    "match_stats": {
+      "matches": 3326081,
+      "win_rate": 0.5135
+    }
+  },
+  {
+    "id": 1047818222,
+    "class_name": "upgrade_debuff_reducer",
+    "name": "Debuff Reducer",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Reduces the duration of all negative effects applied to you.",
+    "active": null,
+    "shop_group": "Debuffs",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/debuff_reducer.webp",
+    "match_stats": {
+      "matches": 2077753,
+      "win_rate": 0.5177
+    }
+  },
+  {
+    "id": 3970837787,
+    "class_name": "upgrade_magic_shield",
+    "name": "Enchanter's Emblem",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "While you are above 65% health, gain bonus \n\n\nSpirit and Cooldown Reduction.",
+    "active": null,
+    "shop_group": "SpiritProtection",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enchanters_emblem.webp",
+    "match_stats": {
+      "matches": 4081073,
+      "win_rate": 0.5063
+    }
+  },
+  {
+    "id": 2447176615,
+    "class_name": "upgrade_cardio_calibrator",
+    "name": "Enduring Speed",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Reduces the effect of enemy Move Speed penalties.",
+    "active": null,
+    "shop_group": "MovementAndAgility",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp",
+    "match_stats": {
+      "matches": 6880017,
+      "win_rate": 0.5209
+    }
+  },
+  {
+    "id": 857669956,
+    "class_name": "upgrade_guardian_ward",
+    "name": "Guardian Ward",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Provide the target with a Barrier and temporary Move Speed. \nCan be self-cast.\nCooldown is reduced by half when cast on someone else.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/guardian_ward.webp",
+    "match_stats": {
+      "matches": 1528816,
+      "win_rate": 0.5109
+    }
+  },
+  {
+    "id": 2603935618,
+    "class_name": "upgrade_healbane",
+    "name": "Healbane",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your \n\n\n\n\n\nspirit damage reduces the enemy's Incoming Healing. If an enemy hero dies under this effect, you receive a large heal.",
+    "active": null,
+    "shop_group": "AntiHealing",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
+    "match_stats": {
+      "matches": 5768963,
+      "win_rate": 0.498
+    }
+  },
+  {
+    "id": 2566692615,
+    "class_name": "upgrade_healing_booster",
+    "name": "Healing Booster",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Increases the effectiveness of your healing.",
+    "active": null,
+    "shop_group": "Revitalization",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
+    "match_stats": {
+      "matches": 5802232,
+      "win_rate": 0.5068
+    }
+  },
+  {
+    "id": 1644605047,
+    "class_name": "upgrade_vex_barrier",
+    "name": "Reactive Barrier",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Gain a Barrier when you are Stunned, Chained, Immobilized, Slept or Silenced.",
+    "active": null,
+    "shop_group": "Revitalization",
+    "in_main_shop": true,
+    "filters": [
+      "anti_cc"
+    ],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/reactive_barrier.webp",
+    "match_stats": {
+      "matches": 2850431,
+      "win_rate": 0.501
+    }
+  },
+  {
+    "id": 2059712766,
+    "class_name": "upgrade_restorative_locket",
+    "name": "Restorative Locket",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": null,
+    "active": "When an enemy uses an ability within 32mm range from you, store one Restoration Stack. \n\nConsume all stacks to heal yourself and replenish up to 3 stamina based on how many stacks you have.",
+    "shop_group": "Revitalization",
+    "in_main_shop": true,
+    "filters": [
+      "stamina"
+    ],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/restorative_locket.webp",
+    "match_stats": {
+      "matches": 1108243,
+      "win_rate": 0.5005
+    }
+  },
+  {
+    "id": 3361075077,
+    "class_name": "upgrade_return_fire",
+    "name": "Return Fire",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Automatically fire a bullet towards any attacker who damages you with their abilities or weapon.",
+    "active": null,
+    "shop_group": "BulletProtection",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/return_fire.webp",
+    "match_stats": {
+      "matches": 383641,
+      "win_rate": 0.4863
+    }
+  },
+  {
+    "id": 876563814,
+    "class_name": "upgrade_health_stealing_magic",
+    "name": "Spirit Lifesteal",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "Lifesteal",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
+    "match_stats": {
+      "matches": 5773834,
+      "win_rate": 0.525
+    }
+  },
+  {
+    "id": 112198670,
+    "class_name": "upgrade_spirit_bubble",
+    "name": "Spirit Shielding",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Gain a Barrier whenever you take significant \n\n\n\n\n\nspirit damage from enemy Heroes in a small time frame.",
+    "active": null,
+    "shop_group": "AdditionalProtection",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_shielding.webp",
+    "match_stats": {
+      "matches": 2545976,
+      "win_rate": 0.4957
+    }
+  },
+  {
+    "id": 3074274290,
+    "class_name": "upgrade_trophy_collector",
+    "name": "Trophy Collector",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Whenever you score an assist or kill, gain extra sprint, ability range and passive soul generation. This effect stacks and persists through death.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [
+      "spirit_range"
+    ],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
+    "match_stats": {
+      "matches": 5510591,
+      "win_rate": 0.5103
+    }
+  },
+  {
+    "id": 805079544,
+    "class_name": "upgrade_weapon_shielding",
+    "name": "Weapon Shielding",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Gain a Barrier whenever you take significant \n\n\n\n\n\nweapon damage from enemy Heroes in a small time frame.",
+    "active": null,
+    "shop_group": "AdditionalProtection",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/weapon_shielding.webp",
+    "match_stats": {
+      "matches": 584496,
+      "win_rate": 0.4662
+    }
+  },
+  {
+    "id": 3140772621,
+    "class_name": "upgrade_improved_bullet_armor",
+    "name": "Bullet Resilience",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "When below 50% health, gain additional Bullet Resist.",
+    "active": null,
+    "shop_group": "BulletProtection",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_resilience.webp",
+    "match_stats": {
+      "matches": 1018890,
+      "win_rate": 0.4645
+    }
+  },
+  {
+    "id": 1414025773,
+    "class_name": "upgrade_counterspell",
+    "name": "Counterspell",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your next parry protects you from the damage and effects of enemy abilities and items. On a successful spell parry \n\n\n\nheal and gain \n\n\nmove speed and \n\n\nSpirit.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [
+      "anti_cc"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/counterspell.webp",
+    "match_stats": {
+      "matches": 1880654,
+      "win_rate": 0.489
+    }
+  },
+  {
+    "id": 3731635960,
+    "class_name": "upgrade_reduce_debuff_duration",
+    "name": "Dispel Magic",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": null,
+    "active": "Purge all non-ultimate negative effects currently applied to you. If any effects were removed, heal yourself and gain a move speed bonus. \nCannot be used while Stunned or Slept.",
+    "shop_group": "Debuffs",
+    "in_main_shop": true,
+    "filters": [
+      "debuff_resist"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/debuff_remover.webp",
+    "match_stats": {
+      "matches": 3555480,
+      "win_rate": 0.4909
+    }
+  },
+  {
+    "id": 3585132399,
+    "class_name": "upgrade_chonky",
+    "name": "Fortitude",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "When you are above 75% health, you have bonus Move Speed.",
+    "active": null,
+    "shop_group": "MoreHealth",
+    "in_main_shop": true,
+    "filters": [
+      "out_of_combat_regen"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fortitude.webp",
+    "match_stats": {
+      "matches": 4726615,
+      "win_rate": 0.5212
+    }
+  },
+  {
+    "id": 1409190604,
+    "class_name": "upgrade_fury_trance",
+    "name": "Fury Trance",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": null,
+    "active": "Grants Fire Rate, Spirit Resistance and Move Speed, and removes the Move Speed penalty while shooting, but Silences you and disables stamina usage and regeneration.",
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fury_trance.webp",
+    "match_stats": {
+      "matches": 259882,
+      "win_rate": 0.5003
+    }
+  },
+  {
+    "id": 2956256701,
+    "class_name": "upgrade_health_nova",
+    "name": "Healing Nova",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Heal yourself and nearby allies.",
+    "active": null,
+    "shop_group": "Healing",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_nova.webp",
+    "match_stats": {
+      "matches": 504893,
+      "win_rate": 0.5096
+    }
+  },
+  {
+    "id": 1252627263,
+    "class_name": "upgrade_boxing_glove",
+    "name": "Lifestrike",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your Melee Attack applies Movement Slow and heals you for a percentage of the Melee Damage dealt plus a fixed amount. \n\nThis heal is 40% effective vs non-heroes. \nCooldown is 1.5x as long for Light Melee hits.",
+    "active": null,
+    "shop_group": "Melee",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/lifestrike.webp",
+    "match_stats": {
+      "matches": 2696424,
+      "win_rate": 0.4967
+    }
+  },
+  {
+    "id": 600033864,
+    "class_name": "upgrade_rocket_booster",
+    "name": "Majestic Leap",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Launch yourself high into the air and grant yourself a Barrier. While in the air, you can use the active again to drop down faster.\n\nCannot be used for 5s if attacked by enemy Hero.",
+    "active": null,
+    "shop_group": "MovementAndAgility",
+    "in_main_shop": true,
+    "filters": [
+      "jump_and_dash"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/majestic_leap.webp",
+    "match_stats": {
+      "matches": 571561,
+      "win_rate": 0.4952
+    }
+  },
+  {
+    "id": 1378931225,
+    "class_name": "upgrade_metal_skin",
+    "name": "Metal Skin",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Become immune to bullets.",
+    "active": null,
+    "shop_group": "AdditionalProtection",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/metal_skin.webp",
+    "match_stats": {
+      "matches": 897970,
+      "win_rate": 0.4049
+    }
+  },
+  {
+    "id": 1804594021,
+    "class_name": "upgrade_rescue_beam",
+    "name": "Rescue Beam",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Heals a target allied hero and yourself for a percentage of Max Health. Once while healing, you can Pull the target towards you. Can be self-cast.",
+    "active": null,
+    "shop_group": "Healing",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/rescue_beam.webp",
+    "match_stats": {
+      "matches": 642025,
+      "win_rate": 0.5123
+    }
+  },
+  {
+    "id": 2163598980,
+    "class_name": "upgrade_tech_purge",
+    "name": "Spirit Resilience",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "When below 50% health, gain additional Spirit Resist.",
+    "active": null,
+    "shop_group": "SpiritProtection",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_resilience.webp",
+    "match_stats": {
+      "matches": 5848417,
+      "win_rate": 0.5044
+    }
+  },
+  {
+    "id": 334300056,
+    "class_name": "upgrade_superior_stamina",
+    "name": "Stamina Mastery",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Allows an additional use of Air Jump or Air Dash before landing.",
+    "active": null,
+    "shop_group": "MovementAndAgility",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/stamina_mastery.webp",
+    "match_stats": {
+      "matches": 5387589,
+      "win_rate": 0.5025
+    }
+  },
+  {
+    "id": 865958998,
+    "class_name": "upgrade_veil_walker",
+    "name": "Veil Walker",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Walking through a cosmic veil grants you Stealth, Heal and increased Move Speed.",
+    "active": null,
+    "shop_group": "AdditionalProtection",
+    "in_main_shop": true,
+    "filters": [
+      "stealth"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/veil_walker.webp",
+    "match_stats": {
+      "matches": 1033180,
+      "win_rate": 0.4902
+    }
+  },
+  {
+    "id": 3270001687,
+    "class_name": "upgrade_warp_stone",
+    "name": "Warp Stone",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Teleport straight ahead, gaining Bullet Resist.",
+    "active": null,
+    "shop_group": "Actives",
+    "in_main_shop": true,
+    "filters": [
+      "teleport"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/warp_stone.webp",
+    "match_stats": {
+      "matches": 1909686,
+      "win_rate": 0.5146
+    }
+  },
+  {
+    "id": 3361811174,
+    "class_name": "upgrade_cheat_death",
+    "name": "Cheat Death",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "SpiritProtection",
+    "in_main_shop": true,
+    "filters": [
+      "invulnerability",
+      "debuff_resist"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/cheat_death.webp",
+    "match_stats": {
+      "matches": 518457,
+      "win_rate": 0.5561
+    }
+  },
+  {
+    "id": 2407781327,
+    "class_name": "upgrade_colossus",
+    "name": "Colossus",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Grow larger in size, gaining bullet resist, spirit resist, and melee damage. \n\nNearby enemies suffer from slow and have reduced dash speed.",
+    "active": null,
+    "shop_group": "MoreHealth",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/colossus.webp",
+    "match_stats": {
+      "matches": 819229,
+      "win_rate": 0.5807
+    }
+  },
+  {
+    "id": 1662311306,
+    "class_name": "upgrade_divine_barrier",
+    "name": "Divine Barrier",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Remove all non-stun debuffs from the target and provide them with a Barrier and Move Speed. \nCan be self-cast. Cooldown is reduced by half when cast on someone else.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [
+      "debuff_resist"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/divine_barrier.webp",
+    "match_stats": {
+      "matches": 982767,
+      "win_rate": 0.5514
+    }
+  },
+  {
+    "id": 2820116164,
+    "class_name": "upgrade_diviners_kevlar",
+    "name": "Diviner's Kevlar",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Upon casting an ultimate ability gain a Barrier and temporary Spirit Power.",
+    "active": null,
+    "shop_group": "AdditionalProtection",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/diviners_kevlar.webp",
+    "match_stats": {
+      "matches": 954315,
+      "win_rate": 0.5825
+    }
+  },
+  {
+    "id": 1427630806,
+    "class_name": "upgrade_healbuff",
+    "name": "Healing Tempo",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Applying \n\n\n\nheal to yourself or an ally grants the target \n\n\nbonus fire rate and \n\n\nbonus move speed.\n\nDoes not apply on innate Regen or passive Bullet/Spirit Lifesteals.",
+    "active": null,
+    "shop_group": "Revitalization",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_tempo.webp",
+    "match_stats": {
+      "matches": 1444292,
+      "win_rate": 0.5556
+    }
+  },
+  {
+    "id": 951866250,
+    "class_name": "upgrade_auto_cleanse",
+    "name": "Indomitable",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [
+      "anti_cc"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/indomitable.webp",
+    "match_stats": {
+      "matches": 1984237,
+      "win_rate": 0.5502
+    }
+  },
+  {
+    "id": 1797283378,
+    "class_name": "upgrade_infuser",
+    "name": "Infuser",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Gain Spirit Lifesteal and Spirit Power.",
+    "active": null,
+    "shop_group": "Lifesteal",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/infuser.webp",
+    "match_stats": {
+      "matches": 1259689,
+      "win_rate": 0.5665
+    }
+  },
+  {
+    "id": 2037039379,
+    "class_name": "upgrade_inhibitor",
+    "name": "Inhibitor",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your bullets build up to reduce the target's outgoing damage and apply healing reduction.",
+    "active": null,
+    "shop_group": "Debuffs",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/inhibitor.webp",
+    "match_stats": {
+      "matches": 945145,
+      "win_rate": 0.556
+    }
+  },
+  {
+    "id": 1250307611,
+    "class_name": "upgrade_juggernaut",
+    "name": "Juggernaut",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "MovementAndAgility",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/juggernaut.webp",
+    "match_stats": {
+      "matches": 2081209,
+      "win_rate": 0.5501
+    }
+  },
+  {
+    "id": 865846625,
+    "class_name": "upgrade_damage_recycler",
+    "name": "Leech",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Reduces the effect of enemy applied healing reduction.",
+    "active": null,
+    "shop_group": "Lifesteal",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/leech.webp",
+    "match_stats": {
+      "matches": 1785575,
+      "win_rate": 0.5451
+    }
+  },
+  {
+    "id": 1371725689,
+    "class_name": "upgrade_phantom_strike",
+    "name": "Phantom Strike",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Teleport to an enemy target and pull them to the ground. Dealing damage, Move speed reduction and Disarm.",
+    "active": null,
+    "shop_group": "SpiritProtection",
+    "in_main_shop": true,
+    "filters": [
+      "teleport",
+      "status_grounded"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/phantom_strike.webp",
+    "match_stats": {
+      "matches": 610344,
+      "win_rate": 0.5651
+    }
+  },
+  {
+    "id": 3491236900,
+    "class_name": "upgrade_deflecting_armor",
+    "name": "Plated Armor",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Gain a chance to either deflect incoming bullets, preventing all \n\n\n\n\n\nweapon damage or prevent all on-hit effects from bullets.",
+    "active": null,
+    "shop_group": "BulletProtection",
+    "in_main_shop": true,
+    "filters": [
+      "physical_resist"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/plated_armor.webp",
+    "match_stats": {
+      "matches": 1425323,
+      "win_rate": 0.5214
+    }
+  },
+  {
+    "id": 1282141666,
+    "class_name": "upgrade_siphon_bullets",
+    "name": "Siphon Bullets",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your bullets temporarily steal Max HP from enemies. Enemies regain their stolen health when the debuff expires.",
+    "active": null,
+    "shop_group": "AdditionalProtection",
+    "in_main_shop": true,
+    "filters": [
+      "healing",
+      "spirit_additional_damage_pct",
+      "hp"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/siphon_bullets.webp",
+    "match_stats": {
+      "matches": 1920122,
+      "win_rate": 0.5809
+    }
+  },
+  {
+    "id": 1955841979,
+    "class_name": "upgrade_spellbreaker",
+    "name": "Spellbreaker",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "The next instance of high \n\n\n\n\n\nspirit damage you take is significantly reduced.",
+    "active": null,
+    "shop_group": "SpiritProtection",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spellbreaker.webp",
+    "match_stats": {
+      "matches": 1142645,
+      "win_rate": 0.5333
+    }
+  },
+  {
+    "id": 3357231760,
+    "class_name": "upgrade_unstoppable",
+    "name": "Unstoppable",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Temporarily suppress negative status effects and become immune to Stun, Silence, Sleep, Root, and Disarm. \nCannot be used while Stunned or Slept.",
+    "active": null,
+    "shop_group": "MoreHealth",
+    "in_main_shop": true,
+    "filters": [
+      "anti_cc"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/unstoppable.webp",
+    "match_stats": {
+      "matches": 1725641,
+      "win_rate": 0.5479
+    }
+  },
+  {
+    "id": 1055679805,
+    "class_name": "upgrade_surging_power",
+    "name": "Vampiric Burst",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": null,
+    "active": "Grants Lifesteal, Fire Rate, and Ammo. This added Ammo is not limited by your max magazine size.",
+    "shop_group": "Lifesteal",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/vampiric_burst.webp",
+    "match_stats": {
+      "matches": 1611299,
+      "win_rate": 0.5398
+    }
+  },
+  {
+    "id": 3028234315,
+    "class_name": "upgrade_absorbing_armor",
+    "name": "Witchmail",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Taking heavy hits of \n\n\n\n\n\nspirit damage from an enemy reduces a random ability cooldown.",
+    "active": null,
+    "shop_group": "SpiritProtection",
+    "in_main_shop": true,
+    "filters": [
+      "spirit_cooldown_and_charges"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/witchmail.webp",
+    "match_stats": {
+      "matches": 1729170,
+      "win_rate": 0.5713
+    }
+  },
+  {
+    "id": 3729138568,
+    "class_name": "upgrade_celestial_guidance",
+    "name": "Celestial Blessing",
+    "slot": "vitality",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Applies an extremely powerful cleanse that replenishes your allies globally.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/celestial_guidance.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 3523480953,
+    "class_name": "upgrade_cloak_of_opportunity",
+    "name": "Cloak of Opportunity",
+    "slot": "vitality",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Block the next debuff that would apply movement lock, Stun, Chained, Immobilize, or Sleep and become Unstoppable. Also gain a Barrier and bonus \n\n\nmove speed",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [
+      "invulnerability",
+      "anti_cc"
+    ],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/cloak_of_opportunity.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 1825399334,
+    "class_name": "upgrade_electric_slippers",
+    "name": "Electric Slippers",
+    "slot": "vitality",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "When sliding, evade bullets, gain fire rate and deal damage to enemies around you. \n\nCooldown is per target.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/electric_slippers.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 230297145,
+    "class_name": "upgrade_eternal_gift",
+    "name": "Eternal Gift",
+    "slot": "vitality",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Periodically gain a random permanent stat buff.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/eternal_gift.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 3949773228,
+    "class_name": "upgrade_nullification_aura",
+    "name": "Nullification Burst",
+    "slot": "vitality",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Removes any positive buffs and prevents stamina usage and healing effects on enemies.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/nullification_aura.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 1736094134,
+    "class_name": "upgrade_icarus_wings",
+    "name": "Seraphim Wings",
+    "slot": "vitality",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "When Airborne, You deal more damage and take reduced damage. Allows unlimited Air Dash and Jumping.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/icarus_wings.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 2319629810,
+    "class_name": "upgrade_shadow_strike",
+    "name": "Shadow Strike",
+    "slot": "vitality",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Go Invisible on Stamina use with no detection range. Doing a melee attack while invisible will cause you to steal bullet and spirit resistance from them and deal damage over time.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/shadow_strike.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 1342610602,
+    "class_name": "upgrade_close_range",
+    "name": "Close Quarters",
+    "slot": "weapon",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Deal additional Weapon Damage when in close range to your target.",
+    "active": null,
+    "shop_group": "WeaponRange",
+    "in_main_shop": true,
+    "filters": [
+      "weapon_range"
+    ],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/close_quarters.webp",
+    "match_stats": {
+      "matches": 4488848,
+      "win_rate": 0.486
+    }
+  },
+  {
+    "id": 1548066885,
+    "class_name": "upgrade_clip_size",
+    "name": "Extended Magazine",
+    "slot": "weapon",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "Magazines",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/basic_magazine.webp",
+    "match_stats": {
+      "matches": 4102712,
+      "win_rate": 0.509
+    }
+  },
+  {
+    "id": 2010028405,
+    "class_name": "upgrade_headshot_booster",
+    "name": "Headshot Booster",
+    "slot": "weapon",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your next headshot against an enemy Hero deals \n\n\n\n\n\nbonus weapon damage.",
+    "active": null,
+    "shop_group": "HeadshotEnthusiasts",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headshot_booster.webp",
+    "match_stats": {
+      "matches": 2365994,
+      "win_rate": 0.4863
+    }
+  },
+  {
+    "id": 3077079169,
+    "class_name": "upgrade_high_velocity_mag",
+    "name": "High-Velocity Rounds",
+    "slot": "weapon",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "BulletVelocity",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
+    "match_stats": {
+      "matches": 7173105,
+      "win_rate": 0.5003
+    }
+  },
+  {
+    "id": 1009965641,
+    "class_name": "upgrade_non_player_bonus",
+    "name": "Monster Rounds",
+    "slot": "weapon",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "Misc",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/monster_rounds.webp",
+    "match_stats": {
+      "matches": 5468214,
+      "win_rate": 0.5011
+    }
+  },
+  {
+    "id": 668299740,
+    "class_name": "upgrade_rapid_rounds",
+    "name": "Rapid Rounds",
+    "slot": "weapon",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "RateOfFire",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
+    "match_stats": {
+      "matches": 5824880,
+      "win_rate": 0.4988
+    }
+  },
+  {
+    "id": 3862866912,
+    "class_name": "upgrade_medic_bullets",
+    "name": "Restorative Shot",
+    "slot": "weapon",
+    "tier": 1,
+    "cost": 800,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your next bullet will heal you based on what target you hit.",
+    "active": null,
+    "shop_group": "Healing",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/restorative_shot.webp",
+    "match_stats": {
+      "matches": 4209397,
+      "win_rate": 0.4891
+    }
+  },
+  {
+    "id": 381961617,
+    "class_name": "upgrade_active_reload",
+    "name": "Active Reload",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "While reloading, pressing Reload during the highlighted portion will instantly finish your reload and grant you Fire Rate, Bullet Lifesteal and Move Speed.",
+    "active": null,
+    "shop_group": "Magazines",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/active_reload.webp",
+    "match_stats": {
+      "matches": 1354017,
+      "win_rate": 0.5303
+    }
+  },
+  {
+    "id": 3403085434,
+    "class_name": "upgrade_fleetfoot_boots",
+    "name": "Fleetfoot",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Removes the Move Speed penalty while shooting.",
+    "active": "Gain bonus Move Speed and Slow Resistance.",
+    "shop_group": "Actives",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/fleetfoot.webp",
+    "match_stats": {
+      "matches": 2616231,
+      "win_rate": 0.5228
+    }
+  },
+  {
+    "id": 2407033488,
+    "class_name": "upgrade_intensifying_clip",
+    "name": "Intensifying Magazine",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Increases Weapon Damage as you continuously fire your weapon.",
+    "active": null,
+    "shop_group": "Magazines",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/intensifying_magazine.webp",
+    "match_stats": {
+      "matches": 1177514,
+      "win_rate": 0.4964
+    }
+  },
+  {
+    "id": 3977876567,
+    "class_name": "upgrade_kinetic_sash",
+    "name": "Kinetic Dash",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "When you Dash-Jump you gain Fire Rate and bonus Ammo until your next reload. Lasts up to 7s.",
+    "active": null,
+    "shop_group": "Misc",
+    "in_main_shop": true,
+    "filters": [
+      "jump_and_dash"
+    ],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/kinetic_dash.webp",
+    "match_stats": {
+      "matches": 1194399,
+      "win_rate": 0.4761
+    }
+  },
+  {
+    "id": 3331811235,
+    "class_name": "upgrade_long_range",
+    "name": "Long Range",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Deal additional Weapon Damage when beyond a minimum distance from your target.",
+    "active": null,
+    "shop_group": "BulletVelocity",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/long_range.webp",
+    "match_stats": {
+      "matches": 1736465,
+      "win_rate": 0.4797
+    }
+  },
+  {
+    "id": 26002154,
+    "class_name": "upgrade_melee_charge",
+    "name": "Melee Charge",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your next Heavy Melee attack against an enemy deals increased damage.",
+    "active": null,
+    "shop_group": "TankingBullets",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/melee_charge.webp",
+    "match_stats": {
+      "matches": 2074007,
+      "win_rate": 0.5055
+    }
+  },
+  {
+    "id": 395867183,
+    "class_name": "upgrade_crackshot",
+    "name": "Mystic Shot",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your next bullet deals bonus \n\n\n\n\n\nspirit damage.",
+    "active": null,
+    "shop_group": "SpiritSlinger",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/mystic_shot.webp",
+    "match_stats": {
+      "matches": 2956334,
+      "win_rate": 0.4971
+    }
+  },
+  {
+    "id": 2064029594,
+    "class_name": "upgrade_pristine_emblem",
+    "name": "Opening Rounds",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your attacks have additional Weapon Damage against enemies above 50% health.",
+    "active": null,
+    "shop_group": "BulletVelocity",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
+    "match_stats": {
+      "matches": 5841685,
+      "win_rate": 0.5021
+    }
+  },
+  {
+    "id": 1763073141,
+    "class_name": "upgrade_rechargingbullets",
+    "name": "Recharging Rush",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Dealing significant \n\n\n\n\n\nweapon damage replenishes a charge for each of your charged abilities.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/recharging_rounds.webp",
+    "match_stats": {
+      "matches": 2466382,
+      "win_rate": 0.5011
+    }
+  },
+  {
+    "id": 393974127,
+    "class_name": "upgrade_slowing_bullets",
+    "name": "Slowing Bullets",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your bullets build up a Movement Slow on enemies.",
+    "active": null,
+    "shop_group": "SlowingBullets",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/slowing_bullets.webp",
+    "match_stats": {
+      "matches": 1134233,
+      "win_rate": 0.4902
+    }
+  },
+  {
+    "id": 1144549437,
+    "class_name": "upgrade_tech_defense_shredders",
+    "name": "Spirit Shredder",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your bullets apply a debuff that reduces the Spirit Resist of the target and grants you and your allies Spirit Lifesteal against them.",
+    "active": null,
+    "shop_group": "SpiritSlinger",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spirit_shredder_bullets.webp",
+    "match_stats": {
+      "matches": 1655477,
+      "win_rate": 0.5007
+    }
+  },
+  {
+    "id": 3647584222,
+    "class_name": "upgrade_split_shot",
+    "name": "Split Shot",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Make your weapon fire multishot. \n\n Hitting more than one Hero per attack will grant a stacking weapon damage bonus. \n\nTargets can only be hit once per multishot.",
+    "active": null,
+    "shop_group": "BulletVelocity",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/split_shot.webp",
+    "match_stats": {
+      "matches": 631905,
+      "win_rate": 0.4869
+    }
+  },
+  {
+    "id": 98582110,
+    "class_name": "upgrade_weapon_backstabber",
+    "name": "Stalker",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Dealing \n\n\n\n\n\nweapon damage at close range opens a wound and grants you \n\n\nbonus move speed. \n\nWounded enemies take \n\n\n\n\n\nspirit damage over time, have reduced bullet resist, and are revealed through walls.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/backstabber.webp",
+    "match_stats": {
+      "matches": 3325382,
+      "win_rate": 0.4913
+    }
+  },
+  {
+    "id": 4104549924,
+    "class_name": "upgrade_blitz_bullets",
+    "name": "Swift Striker",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "RateOfFire",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
+    "match_stats": {
+      "matches": 6127665,
+      "win_rate": 0.5003
+    }
+  },
+  {
+    "id": 2356412290,
+    "class_name": "upgrade_titan_round",
+    "name": "Titanic Magazine",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "Magazines",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp",
+    "match_stats": {
+      "matches": 4302198,
+      "win_rate": 0.5058
+    }
+  },
+  {
+    "id": 1770441818,
+    "class_name": "upgrade_headshot_booster2",
+    "name": "Weakening Headshot",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Landing a Headshot reduces their Bullet Resist.",
+    "active": null,
+    "shop_group": "HeadshotEnthusiasts",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/weakening_headshot.webp",
+    "match_stats": {
+      "matches": 1491298,
+      "win_rate": 0.5129
+    }
+  },
+  {
+    "id": 1932939246,
+    "class_name": "upgrade_thermal_detonator",
+    "name": "Alchemical Fire",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Throw a flask that explodes on contact, creating an area that does increasing \n\n\n\n\n\nspirit damage per second and reduces enemy Bullet Resist.\n\n50% less effective vs non-heroes.",
+    "active": null,
+    "shop_group": "Actives",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/alchemical_fire.webp",
+    "match_stats": {
+      "matches": 429515,
+      "win_rate": 0.5112
+    }
+  },
+  {
+    "id": 3294954488,
+    "class_name": "upgrade_bulletshredimbue",
+    "name": "Ballistic Enchantment",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Imbue an ability with increased range. Dealing damage with that ability grants you increased weapon damage per unique hero hit. Has reduced effect on non-heroes.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/alchemical_seal.webp",
+    "match_stats": {
+      "matches": 1774268,
+      "win_rate": 0.5375
+    }
+  },
+  {
+    "id": 1414319208,
+    "class_name": "upgrade_berserker",
+    "name": "Berserker",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your Weapon Damage increases as you take sustained damage.",
+    "active": null,
+    "shop_group": "TankingBullets",
+    "in_main_shop": true,
+    "filters": [
+      "weapon_damage"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/berserker.webp",
+    "match_stats": {
+      "matches": 2640210,
+      "win_rate": 0.5317
+    }
+  },
+  {
+    "id": 989206714,
+    "class_name": "upgrade_blood_tribute",
+    "name": "Blood Tribute",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "instant_cast_toggle",
+    "is_active": true,
+    "passive": "Toggle: Continually sacrifice Health to improve \n\n\nfire rate, Debuff Resistance and Move Speed.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/blood_tribute.webp",
+    "match_stats": {
+      "matches": 226166,
+      "win_rate": 0.5316
+    }
+  },
+  {
+    "id": 2739107182,
+    "class_name": "upgrade_burst_fire",
+    "name": "Burst Fire",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Briefly gain Fire Rate and Move Speed when one of your bullets hits a hero.",
+    "active": null,
+    "shop_group": "RateOfFire",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/burst_fire.webp",
+    "match_stats": {
+      "matches": 3052954,
+      "win_rate": 0.5173
+    }
+  },
+  {
+    "id": 709540378,
+    "class_name": "upgrade_non_player_bonus_sacrifice",
+    "name": "Cultist Sacrifice",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "press",
+    "is_active": true,
+    "passive": "Target an enemy NPC and consume it for 170% Bonus Souls and grants a powerful long lasting buff.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp",
+    "match_stats": {
+      "matches": 2465534,
+      "win_rate": 0.5066
+    }
+  },
+  {
+    "id": 2463960640,
+    "class_name": "upgrade_reinforcing_casings",
+    "name": "Escalating Resilience",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Grants Bullet Resist when your bullets hit a hero. Each shot can only grant one stack.",
+    "active": null,
+    "shop_group": "Magazines",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/escalating_resilience.webp",
+    "match_stats": {
+      "matches": 1027488,
+      "win_rate": 0.5244
+    }
+  },
+  {
+    "id": 690458959,
+    "class_name": "upgrade_express_shot",
+    "name": "Express Shot",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your next attack will fire twice in quick succession with increased damage and velocity. This attack consumes extra ammo.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/express_shot.webp",
+    "match_stats": {
+      "matches": 1568750,
+      "win_rate": 0.4701
+    }
+  },
+  {
+    "id": 4053935515,
+    "class_name": "upgrade_headhunter",
+    "name": "Headhunter",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your next headshot against an enemy Hero deals \n\n\n\n\n\nbonus weapon damage, \n\n\n\nheal you, and briefly grants \n\n\nbonus move speed.",
+    "active": null,
+    "shop_group": "HeadshotEnthusiasts",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headhunter.webp",
+    "match_stats": {
+      "matches": 1879091,
+      "win_rate": 0.4939
+    }
+  },
+  {
+    "id": 2108215830,
+    "class_name": "upgrade_dps_aura",
+    "name": "Heroic Aura",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Provides Bullet Resist to nearby friendly units.",
+    "active": "Provides \n\n\nmove speed and \n\n\nfire rate to you and nearby allies. Minions get double value.",
+    "shop_group": "Actives",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/heroic_aura.webp",
+    "match_stats": {
+      "matches": 1218875,
+      "win_rate": 0.5572
+    }
+  },
+  {
+    "id": 2678489038,
+    "class_name": "upgrade_hollow_point_rounds",
+    "name": "Hollow Point",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "When you are above 65% health, deal additional Weapon Damage and your bullets reduce enemy Bullet Resist.",
+    "active": null,
+    "shop_group": "Misc",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hollow_point.webp",
+    "match_stats": {
+      "matches": 1218378,
+      "win_rate": 0.5011
+    }
+  },
+  {
+    "id": 2481177645,
+    "class_name": "upgrade_bullet_armor_reduction_aura",
+    "name": "Hunter's Aura",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Reduces nearby enemies' Bullet Resist and Fire Rate. If there is only one enemy hero nearby, this effect is doubled.",
+    "active": null,
+    "shop_group": "WeaponRange",
+    "in_main_shop": true,
+    "filters": [
+      "bullet_vuln"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hunters_aura.webp",
+    "match_stats": {
+      "matches": 2426813,
+      "win_rate": 0.5086
+    }
+  },
+  {
+    "id": 2095565695,
+    "class_name": "upgrade_close_quarter_combat",
+    "name": "Point Blank",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "When in close range to your target, gain Weapon Damage and your bullets apply a Movement Slow.",
+    "active": null,
+    "shop_group": "WeaponRange",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/point_blank.webp",
+    "match_stats": {
+      "matches": 2426542,
+      "win_rate": 0.4951
+    }
+  },
+  {
+    "id": 1798666702,
+    "class_name": "upgrade_cloaking_device_active",
+    "name": "Shadow Weave",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Become Stealthed. Whenever you take damage while Stealthed you get briefly revealed.",
+    "active": "Attacking or using an ability will end your stealth and start an ambush, temporarily granting you bonus Fire Rate, Spirit Power and Melee Damage.",
+    "shop_group": "WeaponRange",
+    "in_main_shop": true,
+    "filters": [
+      "stealth"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/shadow_weave.webp",
+    "match_stats": {
+      "matches": 395182,
+      "win_rate": 0.5063
+    }
+  },
+  {
+    "id": 2152872419,
+    "class_name": "upgrade_sharpshooter",
+    "name": "Sharpshooter",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Deal additional Weapon Damage when beyond a minimum distance from your target.",
+    "active": null,
+    "shop_group": "BulletVelocity",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/sharp_shooter.webp",
+    "match_stats": {
+      "matches": 2040021,
+      "win_rate": 0.4807
+    }
+  },
+  {
+    "id": 4075861416,
+    "class_name": "upgrade_spellslinger_headshots",
+    "name": "Spirit Rend",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": null,
+    "active": null,
+    "shop_group": "SpiritSlinger",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spellslinger_headshots.webp",
+    "match_stats": {
+      "matches": 1354384,
+      "win_rate": 0.5061
+    }
+  },
+  {
+    "id": 811521119,
+    "class_name": "upgrade_chain_lightning",
+    "name": "Tesla Bullets",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your bullets have a chance to shock your target. The shock will jump to a nearby enemy.",
+    "active": null,
+    "shop_group": "SpiritSlinger",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/tesla_bullets.webp",
+    "match_stats": {
+      "matches": 1838631,
+      "win_rate": 0.5235
+    }
+  },
+  {
+    "id": 3696726732,
+    "class_name": "upgrade_toxic_bullets",
+    "name": "Toxic Bullets",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your bullets build up a Bleed on enemies, causing them to lose a percentage of their Max Health over time. Also reduces Incoming Healing on the bleeding target.",
+    "active": null,
+    "shop_group": "Misc",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/toxic_bullets.webp",
+    "match_stats": {
+      "matches": 2797470,
+      "win_rate": 0.5068
+    }
+  },
+  {
+    "id": 3791587546,
+    "class_name": "upgrade_weighted_shots",
+    "name": "Weighted Shots",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your bullets build up a Movement Slow on enemies.",
+    "active": null,
+    "shop_group": "BulletVelocity",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/weighted_shots.webp",
+    "match_stats": {
+      "matches": 1474621,
+      "win_rate": 0.4957
+    }
+  },
+  {
+    "id": 673001892,
+    "class_name": "upgrade_aprounds",
+    "name": "Armor Piercer",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your Bullets have a chance to become unavoidable, piercing through enemies and ignoring their Bullet Resistance.",
+    "active": null,
+    "shop_group": "BulletVelocity",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/armor_piercing_rounds.webp",
+    "match_stats": {
+      "matches": 371910,
+      "win_rate": 0.5512
+    }
+  },
+  {
+    "id": 710436191,
+    "class_name": "upgrade_capacitor",
+    "name": "Capacitor",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "instant_cast",
+    "is_active": true,
+    "passive": "Launch a projectile that deals \n\n\n\n\n\ndamage, applies a strong slow that recovers over time, prevents Stamina usage and Silences their movement-based items and abilities.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [
+      "mobility_reduction"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/capacitor.webp",
+    "match_stats": {
+      "matches": 1176606,
+      "win_rate": 0.5436
+    }
+  },
+  {
+    "id": 3884003354,
+    "class_name": "upgrade_banshee_slugs",
+    "name": "Crippling Headshot",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Landing a Headshot will reduce their Bullet, Spirit Resist, and Incoming Healing.",
+    "active": null,
+    "shop_group": "HeadshotEnthusiasts",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/crippling_headshot.webp",
+    "match_stats": {
+      "matches": 1207008,
+      "win_rate": 0.5577
+    }
+  },
+  {
+    "id": 800008313,
+    "class_name": "upgrade_crushing_fists",
+    "name": "Crushing Fists",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your melee damage will restore ammo and apply a stacking bullet resist debuff on enemies. Heavy melee applies 2 stacks. \n\nIf the target reaches max stacks, they will be stunned.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [
+      "status_stun"
+    ],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/crushing_fists.webp",
+    "match_stats": {
+      "matches": 1443102,
+      "win_rate": 0.5475
+    }
+  },
+  {
+    "id": 339443430,
+    "class_name": "upgrade_fervor",
+    "name": "Frenzy",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "While you are below 50% health, you gain stat bonuses for a duration and existing debuffs on you are reduced.",
+    "active": null,
+    "shop_group": "TankingBullets",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/frenzy.webp",
+    "match_stats": {
+      "matches": 592973,
+      "win_rate": 0.5833
+    }
+  },
+  {
+    "id": 365620721,
+    "class_name": "upgrade_glass_cannon",
+    "name": "Glass Cannon",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Each hero kill grants permanent Fire Rate (up to a max of 8 times). Death results in the loss of 1 stack.",
+    "active": null,
+    "shop_group": "SlowingBullets",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/glass_cannon.webp",
+    "match_stats": {
+      "matches": 913267,
+      "win_rate": 0.5681
+    }
+  },
+  {
+    "id": 1396247347,
+    "class_name": "upgrade_critshot",
+    "name": "Lucky Shot",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your bullets have a chance to be empowered, causing them to deal bonus weapon damage on hit.\nBonus damage cannot Crit.",
+    "active": null,
+    "shop_group": "Misc",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/lucky_shot.webp",
+    "match_stats": {
+      "matches": 1073795,
+      "win_rate": 0.5868
+    }
+  },
+  {
+    "id": 2480592370,
+    "class_name": "upgrade_ricochet",
+    "name": "Ricochet",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your bullets will ricochet on enemies near your target, applying any bullet procs and dealing a percentage of the original damage.",
+    "active": null,
+    "shop_group": "RateOfFire",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/ricochet.webp",
+    "match_stats": {
+      "matches": 3131966,
+      "win_rate": 0.5405
+    }
+  },
+  {
+    "id": 1113837674,
+    "class_name": "upgrade_proc_silence",
+    "name": "Silencer",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your bullets build up to a Silence. Victims are immune to the build up for 10s after silence expires.",
+    "active": null,
+    "shop_group": "WeaponRange",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/silencer.webp",
+    "match_stats": {
+      "matches": 1707161,
+      "win_rate": 0.5868
+    }
+  },
+  {
+    "id": 2221211450,
+    "class_name": "upgrade_enchanted_holsters",
+    "name": "Spellslinger",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "While in-combat whenever you cast an ability or item, gain a stacking buff that improves fire rate and reload speed. \nEach stack refreshes the duration.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spell_slinger.webp",
+    "match_stats": {
+      "matches": 889932,
+      "win_rate": 0.5708
+    }
+  },
+  {
+    "id": 2226497419,
+    "class_name": "upgrade_tech_overflow",
+    "name": "Spiritual Overflow",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Gain bonus Fire Rate, Spirit Power and Spirit Lifesteal by charging up when shooting heroes.",
+    "active": null,
+    "shop_group": "SpiritSlinger",
+    "in_main_shop": true,
+    "filters": [],
+    "corruptible": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp",
+    "match_stats": {
+      "matches": 2922400,
+      "win_rate": 0.5557
+    }
+  },
+  {
+    "id": 3568217437,
+    "class_name": "upgrade_eldritch_shot",
+    "name": "Haunting Shot",
+    "slot": "weapon",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Your next bullet applies a powerful debuff reducing the enemy's damage output, healing and movement speed. It also deals \n\n\n\n\n\nbonus spirit damage based on the target's current Health. \n\nThe bullet is larger and penetrates through targets.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/eldritch_shot.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 3269957497,
+    "class_name": "upgrade_infinite_rounds",
+    "name": "Infinite Rounds",
+    "slot": "weapon",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "You have infinite ammo.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/infinite_rounds.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  },
+  {
+    "id": 64550694,
+    "class_name": "upgrade_runed_gauntlets",
+    "name": "Runed Gauntlets",
+    "slot": "weapon",
+    "tier": 5,
+    "cost": 9999,
+    "activation": "passive",
+    "is_active": false,
+    "passive": "Every time you land a heavy melee, your existing cooldowns get reduced.",
+    "active": null,
+    "shop_group": null,
+    "in_main_shop": false,
+    "filters": [],
+    "corruptible": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/runed_gauntlets.webp",
+    "match_stats": {
+      "matches": null,
+      "win_rate": null
+    }
+  }
+]

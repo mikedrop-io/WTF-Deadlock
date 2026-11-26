@@ -1,0 +1,93 @@
+/* Phone layout, plus the "Open on phone" dialog. Loaded last; the phone rules only apply on narrow screens. */
+
+/* ---------- Open on phone dialog ---------- */
+.phone-btn { margin-top: 10px; color: var(--accent-2); }
+.modal { position: fixed; inset: 0; z-index: 40; background: #000a; display: grid; place-items: center; padding: 16px; }
+.modal[hidden] { display: none; }
+.modal-box { position: relative; width: min(640px, 100%); max-height: 90vh; overflow: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 3px; padding: 20px; }
+.modal-box h3 { margin: 0 0 6px; }
+.modal-close { position: absolute; top: 10px; right: 10px; font-size: 20px; line-height: 1; padding: 4px 10px; }
+.phone-links { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin: 14px 0; }
+.phone-link { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.phone-link .qr { background: #fff; padding: 8px; border-radius: 3px; width: 200px; height: 200px; }
+.phone-link .qr svg { width: 100%; height: 100%; display: block; }
+.phone-link code { font-size: 12px; color: var(--muted); }
+.phone-help summary { cursor: pointer; color: var(--accent); }
+.phone-help ol { padding-left: 20px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+
+/* ---------- Phones ---------- */
+@media (max-width: 760px) {
+  body { flex-direction: column; overflow: hidden; }
+  main { flex: 1; min-height: 0; padding-bottom: 62px; }
+  .view { padding: 12px; }
+
+  /* sidebar -> bottom tab bar */
+  .sidebar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; width: auto; height: 60px;
+    flex-direction: row; align-items: stretch; gap: 0; padding: 0; border-right: none; border-top: 1px solid var(--line);
+    overflow-x: auto; background: var(--grain), #0d0d0d;
+  }
+  .brand, .phone-btn { display: none; }
+  .nav { flex: 1 0 auto; min-width: 72px; text-align: center; font-size: 12px; padding: 6px 8px; border-radius: 0; border: none; border-top: 3px solid transparent; }
+  .nav.active { background: linear-gradient(180deg, #c4432f26, transparent); border-top-color: var(--red); }
+
+  /* Home */
+  #view-home.active { padding: 14px 12px 30px; }
+  .home-top { flex-wrap: wrap; }
+  .home-status { margin-left: 0; flex-basis: 100%; }
+  .featured { grid-template-columns: 1fr; }
+  .featured img { max-height: 180px; }
+  .featured h2 { font-size: 22px; }
+  .video-strip { grid-auto-columns: 70%; gap: 10px; }
+  .earlier-row .news-row { max-width: 220px; }
+  .home-two { grid-template-columns: 1fr; }
+
+  /* Heroes */
+  .hero-gallery { padding: 12px; }
+  .gallery-bar #hero-search { max-width: none; }
+  .hero-tiles { grid-template-columns: repeat(2, 1fr); gap: 4px; }
+  .hero-tile .tile-wr, .hero-tile .tile-tags { display: none; }
+  .hero-page { padding: 12px; }
+  .hero-head { min-height: 170px; flex-wrap: wrap; padding-right: 12px; }
+  .hero-head .portrait { height: 150px; }
+  .hero-head .head-name { height: 42px; }
+  .abilities { grid-template-columns: 1fr; }
+  .stat { min-width: 76px; }
+
+  /* Builds: list on top, chosen build below */
+  #view-builds.active { overflow: auto; }
+  .bp-layout { display: block; height: auto; }
+  .bp-side { border-right: none; }
+  .bp-list { max-height: 46vh; }
+  .bp-detail { overflow: visible; padding: 14px 12px 30px; }
+  .bv-head { flex-wrap: wrap; }
+  .bv-item { width: calc(70px * var(--tile, 1)); }
+  .bv-skills { padding: 10px; }
+
+  /* Match: everything in one column, map full width */
+  .mt-bar .clock { font-size: 44px; }
+  .clock-controls button { padding: 8px 12px; }
+  .mt-grid { grid-template-columns: 1fr; }
+  .mt-map .map-frame { height: auto; }
+  .map-svg { width: 100%; height: auto; }
+  .zoom { margin-left: 0; }
+
+  /* Matches */
+  .match-form input { width: 100%; }
+  .checkpoints { grid-template-columns: 1fr; }
+
+  .toasts { width: calc(100vw - 24px); right: 12px; }
+  .item-pop { width: calc(100vw - 24px); }
+}
+
+/* Phone access on/off */
+#phone-off p { margin: 10px 0; }
+#phone-msg:empty { display: none; }
+.phone-off-btn { display: block; margin: 12px auto 0; font-size: 13px; }
+.phone-off-btn[hidden], .phone-help[hidden] { display: none; }
+
+/* "Open my data folder": a quiet link at the bottom of the sidebar (PC window only) */
+.data-btn { margin-top: auto; background: none; border: none; padding: 8px 12px; text-align: left; font-size: 12px; color: var(--muted); text-transform: none; letter-spacing: 0; }
+.data-btn:hover { color: var(--text); background: none; }
+.data-btn[hidden] { display: none; }
+@media (max-width: 760px) { .data-btn { display: none; } }

@@ -1,0 +1,15 @@
+{
+  "name": "wtf-deadlock-streamdeck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Stream Deck plugin for WTF Deadlock: live match timer keys that talk to the app over 127.0.0.1.",
+  "scripts": {
+    "bundle": "esbuild src/plugin.js --bundle --platform=node --target=node20 --format=cjs --outfile=com.deadlocktrainer.remote.sdPlugin/bin/plugin.js"
+  },
+  "dependencies": {
+    "ws": "8.18.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.0"
+  }
+}

@@ -1,0 +1,2 @@
+# Batch files need Windows line endings or cmd mis-reads their labels
+*.bat text eol=crlf

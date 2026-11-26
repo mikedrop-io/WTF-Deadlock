@@ -1,0 +1,417 @@
+{
+  "_about": "Match timeline for The Cursed Apple. Not in the Deadlock API; hand-copied facts from deadlocklabs.gg/tools/map and /tools/mechanics (they read them from the game files and check against the City Never Sleeps update). Re-check after each major patch.",
+  "patch": "City Never Sleeps (2026-09-29) + 10-14-2026 minor update",
+  "verified_on": "2026-10-17",
+  "major_update": {
+    "name": "City Never Sleeps",
+    "date": "2026-09-29",
+    "note": "Last big balance/map update. Builds last edited before it are flagged as possibly outdated."
+  },
+  "source": [
+    "https://deadlocklabs.gg/tools/map",
+    "https://deadlocklabs.gg/tools/mechanics"
+  ],
+  "times_in_seconds": true,
+  "jungle": [
+    {
+      "id": "small_camp",
+      "name": "Small neutral camp",
+      "count": 4,
+      "first_spawn": 120,
+      "respawn_after_clear": 85,
+      "souls": 41,
+      "souls_per_min": 0.44,
+      "health": 129,
+      "dps": 4.8
+    },
+    {
+      "id": "medium_camp",
+      "name": "Medium neutral camp",
+      "count": 25,
+      "first_spawn": 300,
+      "respawn_after_clear": 290,
+      "souls": 68,
+      "souls_per_min": 0.73,
+      "health": 322,
+      "dps": 12.3
+    },
+    {
+      "id": "large_camp",
+      "name": "Large neutral camp",
+      "count": 11,
+      "first_spawn": 480,
+      "respawn_after_clear": 335,
+      "souls": 181,
+      "souls_per_min": 1.95,
+      "health": 1133,
+      "dps": 18.2
+    },
+    {
+      "id": "sinners_sacrifice",
+      "name": "Sinner's Sacrifice",
+      "count": 11,
+      "first_spawn": 480,
+      "respawn_after_clear": 300,
+      "souls": 155,
+      "souls_per_min": 1.67,
+      "health": 500,
+      "notes": "Melee only. Hits back for 80. Timing window 0.5s of 3s; 40% of rounds run the bar 1.65x faster."
+    }
+  ],
+  "objectives": [
+    {
+      "id": "midboss",
+      "name": "Mid Boss",
+      "first_spawn": 0,
+      "respawn_after_kill": [
+        420,
+        360,
+        300
+      ],
+      "respawn_min": 300,
+      "health": 13000,
+      "health_per_min": 195,
+      "reward": "Rejuvenator team buff for 180s: 15% bullet resist, 35% status resist, 15 HP/s regen",
+      "rejuvenator_by_kill": [
+        {
+          "trooper_health_mult": 1.7,
+          "respawn_mult": 0.5
+        },
+        {
+          "trooper_health_mult": 2.0,
+          "respawn_mult": 0.4
+        },
+        {
+          "trooper_health_mult": 2.3,
+          "respawn_mult": 0.3
+        }
+      ]
+    },
+    {
+      "id": "guardian",
+      "name": "Guardian",
+      "per": "lane",
+      "count": 1,
+      "health": 5500,
+      "bounty": 1375,
+      "bullet_resist": 0.1,
+      "dps": 80,
+      "notes": "Takes 50% less damage at 0:00, scaling to 50% more by 12:00."
+    },
+    {
+      "id": "walker",
+      "name": "Walker",
+      "per": "lane",
+      "count": 1,
+      "health": 6000,
+      "bounty": 3675,
+      "bullet_resist": 0.35,
+      "empowered_health": [
+        9000,
+        12000
+      ],
+      "notes": "Stomp deals up to 15% of max health."
+    },
+    {
+      "id": "base_guardian",
+      "name": "Base Guardian",
+      "per": "lane",
+      "count": 2,
+      "health": 4000,
+      "bounty": 1000,
+      "bullet_resist": 0.2,
+      "notes": "+40% backdoor resist, minus 20% per attacking hero."
+    },
+    {
+      "id": "shrine",
+      "name": "Shrine",
+      "per": "base",
+      "count": 2,
+      "health": 5000,
+      "bounty": 2000,
+      "bullet_resist": 0.2,
+      "notes": "Second shrine has 10,000 HP. Invulnerable until one pair of Base Guardians dies."
+    },
+    {
+      "id": "patron",
+      "name": "Patron",
+      "per": "base",
+      "count": 1,
+      "health": 12000,
+      "phase2_health": 12000,
+      "health_growth_per_min": [
+        250,
+        450
+      ],
+      "growth_starts": 1200,
+      "notes": "Regenerates 120 HP/s after 20s out of combat."
+    }
+  ],
+  "objective_bounty_split": "25% to heroes nearby, the rest split across all six players.",
+  "map_events": [
+    {
+      "id": "soul_urn",
+      "name": "Soul Urn",
+      "first_spawn": 600,
+      "interval": 300,
+      "sides_alternate": true,
+      "runner_bounty": 250,
+      "runner_bounty_per_min": 70,
+      "permanent_buffs_on_deposit": 4,
+      "decay_starts_after_pickup": 45,
+      "fully_decayed_after_pickup": 90,
+      "auto_walks_after": 180,
+      "notes": "Dropped when the runner is hit by light/heavy melee, stunned or killed. Cannot be dropped on purpose; runner cannot parry."
+    },
+    {
+      "id": "unstable_rift",
+      "name": "Unstable Rift",
+      "first_spawn_window": [
+        840,
+        960
+      ],
+      "interval": 420,
+      "interval_jitter": 60,
+      "warning": 20,
+      "capture_seconds": {
+        "favored": 6,
+        "neutral": 12,
+        "unfavored": 18
+      },
+      "gives_up_after": 60,
+      "rift_troopers": "5, up to 14 when behind; drop no souls; 25% melee resist",
+      "comeback": "10% resist +1%/min (max 40%) in 35m radius, scales with net-worth deficit, full at 15% behind"
+    },
+    {
+      "id": "powerup_crates",
+      "name": "Power-up crates",
+      "first_spawn": 300,
+      "interval": 300,
+      "buff_duration": 160,
+      "buffs": {
+        "weapon": {
+          "at_5min": {
+            "fire_rate": 0.12,
+            "clip_size": 0.35
+          },
+          "at_40min": {
+            "fire_rate": 0.35,
+            "clip_size": 0.7
+          }
+        },
+        "vitality": {
+          "at_5min": {
+            "max_health": 200,
+            "health_regen": 4
+          },
+          "at_40min": {
+            "max_health": 750,
+            "health_regen": 40
+          }
+        },
+        "spirit": {
+          "at_5min": {
+            "spirit_power": 15,
+            "cooldown_reduction": 0.12
+          },
+          "at_40min": {
+            "spirit_power": 65,
+            "cooldown_reduction": 0.2
+          }
+        },
+        "movement": {
+          "at_5min": {
+            "stamina": 2,
+            "sprint_speed": 1.5,
+            "zipline_speed": 0.4,
+            "stamina_regen": 0.2
+          },
+          "at_40min": {
+            "stamina": 4,
+            "sprint_speed": 4.0,
+            "zipline_speed": 0.8,
+            "stamina_regen": 0.5
+          }
+        }
+      }
+    },
+    {
+      "id": "bridge_buffs",
+      "name": "Bridge buffs",
+      "count": 2,
+      "first_spawn": 300,
+      "interval": 300
+    },
+    {
+      "id": "the_broker",
+      "name": "The Broker (limited-time event)",
+      "active": false,
+      "ran": [
+        "2026-09-29",
+        "2026-10-02"
+      ],
+      "first_open": 1800,
+      "interval": 900,
+      "notes": "Corrupts a Tier 3/4 item for its base price: 1-2 random stat penalties, other stats boosted. Source: mobalytics.gg/deadlock/guides/the-broker-corrupted-items"
+    }
+  ],
+  "pickups": [
+    {
+      "id": "crates",
+      "name": "Crates and golden statues",
+      "first_spawn": 180,
+      "respawn_after_clear": 180,
+      "souls": 23,
+      "souls_per_min": 2
+    },
+    {
+      "id": "tunnel_crates",
+      "name": "Crates and statues in tunnels",
+      "first_spawn": 300,
+      "respawn_after_clear": 300
+    },
+    {
+      "id": "bell_tower_plaza_crates",
+      "name": "Bell Tower and Sunken Plaza crates",
+      "first_spawn": 300,
+      "respawn_after_clear": 180
+    },
+    {
+      "id": "midboss_pit_crates",
+      "name": "Crates above the Mid Boss",
+      "first_spawn": 600,
+      "respawn_after_clear": 180
+    },
+    {
+      "id": "tough_crates",
+      "name": "Tough crate (heavy melee only)",
+      "count": 73,
+      "souls": 46,
+      "souls_per_min": 4
+    },
+    {
+      "id": "healing_snacks",
+      "name": "Healing Snack",
+      "count": 36,
+      "first_spawn": 180,
+      "respawn_after_pickup": 180,
+      "effect": "10% max health over 4s"
+    },
+    {
+      "id": "base_orb_spawner",
+      "name": "Base orb spawner",
+      "first_spawn": 180,
+      "effect": "10 souls every 2s"
+    }
+  ],
+  "breakable_stat_buffs": {
+    "levels_unlock_at": [
+      0,
+      600,
+      1800
+    ],
+    "per_level": {
+      "spirit_power": [
+        2,
+        3,
+        4
+      ],
+      "fire_rate_pct": [
+        1.5,
+        2,
+        2.5
+      ],
+      "clip_size_pct": [
+        3,
+        5,
+        7
+      ],
+      "max_health": [
+        15,
+        20,
+        30
+      ],
+      "cooldown_reduction_pct": [
+        0.5,
+        0.75,
+        1
+      ],
+      "weapon_damage_pct": [
+        3,
+        4,
+        6
+      ],
+      "bullet_resist_pct": [
+        0.5,
+        0.75,
+        1
+      ],
+      "spirit_resist_pct": [
+        0.5,
+        0.75,
+        1
+      ],
+      "ability_range_pct": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "move_speed_mps": [
+        0.1,
+        0.2,
+        0.3
+      ]
+    }
+  },
+  "lane": {
+    "trooper_souls": 100,
+    "trooper_souls_per_min": 2,
+    "deniable_orb_share": 0.5,
+    "troopers": [
+      {
+        "id": "ranged",
+        "health": 300,
+        "dps": 35,
+        "range": 1000
+      },
+      {
+        "id": "melee",
+        "health": 400,
+        "dps": 60,
+        "range": 1400
+      },
+      {
+        "id": "medic",
+        "health": 350,
+        "dps": 35,
+        "range": 1400,
+        "notes": "Drops a heal: 13% missing HP + 150 (+2/min) over 4s to allies within 35m."
+      }
+    ]
+  },
+  "kills": {
+    "hero_bounty": {
+      "start": 200,
+      "at_40min": 2200
+    },
+    "first_blood_bonus": 125,
+    "soul_share_by_players_nearby": {
+      "trooper": [
+        1.0,
+        0.54,
+        0.36,
+        0.25,
+        0.2,
+        0.16
+      ],
+      "hero": [
+        1.25,
+        0.57,
+        0.28,
+        0.18,
+        0.11,
+        0.08
+      ]
+    }
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "item_price_per_tier": [
+    0,
+    800,
+    1600,
+    3200,
+    6400,
+    9999
+  ],
+  "trooper_kill_share": [
+    1.0,
+    0.54,
+    0.36,
+    0.25,
+    0.2,
+    0.16
+  ],
+  "hero_kill_share": [
+    1.25,
+    0.575,
+    0.283,
+    0.175,
+    0.11,
+    0.083
+  ],
+  "objective_bounties": {
+    "gold_per_orb": 0,
+    "near_player_split_pct": 25.0,
+    "tier1_gold_kill": 1375,
+    "tier1_gold_orbs": 0,
+    "tier2_gold_kill": 3675,
+    "tier2_gold_orbs": 0,
+    "base_guardians_gold_kill": 1000,
+    "base_guardians_gold_orbs": 0,
+    "shrines_gold_kill": 2000,
+    "shrines_gold_orbs": 0,
+    "patron_phase1_gold_kill": 0,
+    "patron_phase1_gold_orbs": 0
+  },
+  "rejuvenator": {
+    "rejuvinator_expiration_warning_timing": 30.0,
+    "rejuvinator_buff_duration": 180.0,
+    "rejuvinator_drop_height": 500.0,
+    "rejuvinator_drop_duration": 6.0,
+    "trooper_health_mult": [
+      1.7,
+      2.0,
+      2.3
+    ],
+    "player_respawn_mult": [
+      0.5,
+      0.4,
+      0.3
+    ],
+    "rejuvinator_rebirth_duration": [
+      180.0,
+      180.0,
+      180.0
+    ]
+  },
+  "street_brawl": {
+    "respawn_times": [
+      25,
+      25,
+      30,
+      30,
+      30
+    ],
+    "gold_per_round": [
+      5600,
+      7400,
+      9400,
+      11600,
+      14000
+    ],
+    "apper_round": [
+      6,
+      6,
+      5,
+      5,
+      10
+    ],
+    "item_draft_rerolls_per_round": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round_length_minutes": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "round_length_minutes_urgent": [
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.5
+    ],
+    "overtime_respawn_time_increase": [
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      30.0
+    ],
+    "overtime_respawn_time_increase_urgent": [
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      45.0
+    ],
+    "overtime_trooper_health_scale": [
+      1.75,
+      1.75,
+      1.75,
+      2.0,
+      2.5
+    ],
+    "overtime_trooper_damage_scale": [
+      1.44,
+      1.44,
+      1.44,
+      1.44,
+      1.56
+    ],
+    "buy_time": [
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "pre_buy_time": [
+      6.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "score_to_win": 3,
+    "scoring_time": 6.0,
+    "lane_number": 4,
+    "objective_max_health": [
+      1800,
+      3200,
+      4600,
+      6000,
+      7400
+    ],
+    "tier2_bonus_health": 4000,
+    "comeback_bonus_health": 1200,
+    "comeback_bonus_health_critical": 2800,
+    "trooper_spawn_timer": [
+      18.0,
+      18.0,
+      15.0,
+      15.0,
+      15.0
+    ],
+    "trooper_spawn_before_round_start_timer": 5.0,
+    "zip_boost_cooldown_on_start": 20.0,
+    "buy_time_grace_period": 60.0,
+    "tier1_max_resist_time": 2.2,
+    "tier2_max_resist_time": 2.2,
+    "ultimate_unlock_round": 1,
+    "corrupt_item_round": 0,
+    "item_draft_rounds_per_game_round": [
+      {
+        "chance_rare": {
+          "outcomes_to_weights": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 10.0,
+            "3": 60.0,
+            "4": 40.0,
+            "5": 20.0,
+            "6": 0.0
+          }
+        },
+        "chance_enhanced": {
+          "outcomes_to_weights": {
+            "0": 10.0,
+            "1": 20.0,
+            "2": 20.0,
+            "3": 35.0,
+            "4": 15.0,
+            "5": 0.0,
+            "6": 0.0
+          }
+        },
+        "item_draft_rounds": [
+          {
+            "normal_mod_tier": 1,
+            "rare_mod_tier": 2
+          },
+          {
+            "normal_mod_tier": 2,
+            "rare_mod_tier": 3
+          },
+          {
+            "normal_mod_tier": 3,
+            "rare_mod_tier": 4
+          }
+        ]
+      },
+      {
+        "chance_rare": {
+          "outcomes_to_weights": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 10.0,
+            "3": 60.0,
+            "4": 40.0,
+            "5": 20.0,
+            "6": 0.0
+          }
+        },
+        "chance_enhanced": {
+          "outcomes_to_weights": {
+            "0": 10.0,
+            "1": 20.0,
+            "2": 20.0,
+            "3": 35.0,
+            "4": 15.0,
+            "5": 0.0,
+            "6": 0.0
+          }
+        },
+        "item_draft_rounds": [
+          {
+            "normal_mod_tier": 2,
+            "rare_mod_tier": 3
+          },
+          {
+            "normal_mod_tier": 3,
+            "rare_mod_tier": 4
+          },
+          {
+            "normal_mod_tier": 3,
+            "rare_mod_tier": 4
+          }
+        ]
+      },
+      {
+        "chance_rare": {
+          "outcomes_to_weights": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 10.0,
+            "3": 60.0,
+            "4": 40.0,
+            "5": 20.0,
+            "6": 0.0
+          }
+        },
+        "chance_enhanced": {
+          "outcomes_to_weights": {
+            "0": 10.0,
+            "1": 20.0,
+            "2": 20.0,
+            "3": 35.0,
+            "4": 15.0,
+            "5": 0.0,
+            "6": 0.0
+          }
+        },
+        "item_draft_rounds": [
+          {
+            "normal_mod_tier": 2,
+            "rare_mod_tier": 3
+          },
+          {
+            "normal_mod_tier": 3,
+            "rare_mod_tier": 4
+          },
+          {
+            "normal_mod_tier": 4,
+            "rare_mod_tier": 5
+          }
+        ]
+      },
+      {
+        "chance_rare": {
+          "outcomes_to_weights": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 10.0,
+            "3": 60.0,
+            "4": 40.0,
+            "5": 20.0,
+            "6": 0.0
+          }
+        },
+        "chance_enhanced": {
+          "outcomes_to_weights": {
+            "0": 10.0,
+            "1": 20.0,
+            "2": 20.0,
+            "3": 35.0,
+            "4": 15.0,
+            "5": 0.0,
+            "6": 0.0
+          }
+        },
+        "item_draft_rounds": [
+          {
+            "normal_mod_tier": 3,
+            "rare_mod_tier": 4
+          },
+          {
+            "normal_mod_tier": 3,
+            "rare_mod_tier": 4
+          },
+          {
+            "normal_mod_tier": 4,
+            "rare_mod_tier": 5
+          }
+        ]
+      },
+      {
+        "chance_rare": {
+          "outcomes_to_weights": {
+            "0": 5.0,
+            "1": 10.0,
+            "2": 40.0,
+            "3": 10.0,
+            "4": 0.0,
+            "5": 0.0
+          }
+        },
+        "chance_enhanced": {
+          "outcomes_to_weights": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 5.0,
+            "3": 35.0,
+            "4": 15.0,
+            "5": 0.0,
+            "6": 0.0
+          }
+        },
+        "item_draft_rounds": [
+          {
+            "normal_mod_tier": 4,
+            "rare_mod_tier": 5
+          },
+          {
+            "normal_mod_tier": 4,
+            "rare_mod_tier": 5
+          },
+          {
+            "normal_mod_tier": 4,
+            "rare_mod_tier": 5
+          }
+        ]
+      }
+    ],
+    "item_drafts": {
+      "1": {
+        "bucket": {
+          "normal": 40.0,
+          "good": 60.0
+        },
+        "name": "Tier 1"
+      },
+      "2": {
+        "bucket": {
+          "normal": 60.0,
+          "good": 40.0
+        },
+        "name": "Tier 2"
+      },
+      "3": {
+        "bucket": {
+          "normal": 60.0,
+          "good": 40.0
+        },
+        "name": "Tier 3"
+      },
+      "4": {
+        "bucket": {
+          "normal": 65.0,
+          "good": 35.0
+        },
+        "name": "Tier 4"
+      },
+      "5": {
+        "bucket": {
+          "normal": 80.0,
+          "good": 20.0
+        },
+        "name": "Tier 5"
+      }
+    }
+  }
+}

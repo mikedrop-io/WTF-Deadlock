@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c0f10">
+  <title>WTF Deadlock</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Forum&family=Jost:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="builds.css">
+  <link rel="stylesheet" href="items.css">
+  <link rel="stylesheet" href="crosshairs.css">
+  <link rel="stylesheet" href="stats.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="brand"><span class="brand-em">W</span><div>WTF<small>DEADLOCK</small></div></div>
+    <button class="nav active" data-view="home">Home</button>
+    <button class="nav" data-view="heroes">Heroes</button>
+    <button class="nav" data-view="builds">Builds</button>
+    <button class="nav" data-view="match">Match</button>
+    <button class="nav" data-view="crosshairs">Crosshairs</button>
+    <button class="nav" data-view="matches">Match History</button>
+    <button class="nav" data-view="meta">Meta</button>
+    <button class="nav phone-btn" id="phone-open">📱 Open on phone</button>
+    <button class="welcome-btn" id="welcome-open">👋 Welcome &amp; setup</button>
+    <button class="data-btn" id="data-open" title="Your settings, saved builds and match history, in File Explorer">Open my data folder</button>
+    <div id="app-version" class="app-version"></div>
+  </nav>
+
+  <main>
+    <!-- HOME -->
+    <section id="view-home" class="view active">
+      <div class="home-col">
+        <div class="home-top">
+          <h2 class="home-title">Deadlock <span class="hl">today</span></h2>
+          <span class="home-status"><span id="home-updated"></span> · <button id="home-refresh" class="link">Refresh</button></span>
+        </div>
+        <div id="home-featured"></div>
+        <div class="earlier">
+          <span class="earlier-label">Earlier</span>
+          <div id="home-official" class="earlier-row"></div>
+          <button id="home-all-news" class="link">All news →</button>
+        </div>
+        <div id="home-news-all" class="panel news-all" hidden></div>
+        <section>
+          <div class="home-head"><h3>Live now</h3>
+            <span class="home-head-tools"><span id="live-status" class="hint"></span><button id="live-manage">Streamers</button></span></div>
+          <div id="live-strip" class="video-strip live-strip"></div>
+          <p id="live-also" class="hint live-also"></p>
+        </section>
+        <section>
+          <div class="home-head"><h3>New videos</h3>
+            <span class="scroll-btns"><button id="home-vid-prev" aria-label="Earlier videos">‹</button><button id="home-vid-next" aria-label="More videos">›</button></span></div>
+          <div class="chips-bar">
+            <div id="home-chips" class="chips-row"></div>
+            <select id="home-hero" aria-label="Videos about a hero"><option value="">All heroes</option></select>
+          </div>
+          <div id="home-videos" class="video-strip"></div>
+          <p id="home-vid-note" class="hint vid-note"></p>
+        </section>
+        <div class="home-two">
+          <section><div class="home-head"><h3>New to Deadlock?</h3></div><div id="home-start" class="panel start-here"></div></section>
+        </div>
+      </div>
+    </section>
+
+    <!-- HEROES -->
+    <section id="view-heroes" class="view">
+      <div id="hero-gallery" class="hero-gallery">
+        <div id="hero-first" class="hero-first"></div>
+        <div class="gallery-bar">
+          <h2 class="home-title">Pick your <span class="hl">hero</span></h2>
+          <input id="hero-search" type="search" placeholder="Search heroes or roles…" autocomplete="off">
+          <label class="check">Sort
+            <select id="hero-sort">
+              <option value="name">Name</option>
+              <option value="easy">Easiest first</option>
+              <option value="winrate">Win rate</option>
+            </select></label>
+          <label class="check">Group
+            <select id="hero-group">
+              <option value="type">By type</option>
+              <option value="difficulty">By difficulty</option>
+              <option value="">No groups</option>
+            </select></label>
+          <button id="hero-compare-toggle" class="hc-toggle" title="Pick 2 or 3 heroes to see them side by side">Compare heroes</button>
+          <span id="hero-count" class="hint"></span>
+        </div>
+        <div id="hero-types" class="hero-types"></div>
+        <div id="hero-grid"></div>
+        <div id="hc-tray" class="hc-tray" hidden>
+          <span id="hc-picked" class="hc-picked"></span>
+          <span class="hint" id="hc-hint">Pick 2 or 3 heroes</span>
+          <button id="hc-go" class="primary" disabled>Compare</button>
+          <button id="hc-cancel">Cancel</button>
+        </div>
+      </div>
+      <div id="hero-compare" class="hero-compare" hidden>
+        <button id="hc-back" class="back">← All heroes</button>
+        <div id="hc-table"></div>
+      </div>
+      <div id="hero-page" class="hero-page" hidden>
+        <button id="hero-back" class="back">← All heroes</button>
+        <div id="hero-detail" class="hero-detail"></div>
+      </div>
+    </section>
+
+    <!-- BUILDS -->
+    <section id="view-builds" class="view">
+      <div class="bp-layout">
+        <aside class="bp-side">
+          <div class="bp-tabs" role="tablist">
+            <button class="on" data-bp-tab="mine" role="tab">My builds</button>
+            <button data-bp-tab="browse" role="tab">Browse all</button>
+          </div>
+          <div id="bp-browse" class="bp-pane" hidden>
+            <div class="bp-filters bb-filters">
+              <div class="bb-search"><input id="bb-search" type="search" placeholder="Search builds…" autocomplete="off" aria-label="Search builds"></div>
+              <div class="bb-grid">
+                <div><label for="bb-hero">Hero</label><select id="bb-hero"></select></div>
+                <div><label for="bb-sort">Sort by</label>
+                  <select id="bb-sort">
+                    <option value="patch">Popular this patch</option>
+                    <option value="favorites">Most favorites ever</option>
+                    <option value="newest">Newest</option>
+                    <option value="updated">Just updated</option>
+                  </select></div>
+              </div>
+              <label class="check"><input type="checkbox" id="bb-english" checked> English builds only</label>
+              <div id="bb-author" class="bb-author" hidden></div>
+              <div id="bb-count" class="bb-count"></div>
+            </div>
+            <div id="bb-list" class="bp-list"></div>
+          </div>
+          <div id="bp-mine" class="bp-pane">
+          <div class="bp-import">
+            <label for="bp-import-id">Add a build <span class="help-q" tabindex="0" aria-label="How to add a build" data-tip="<b>How to add a build</b><br>1. Paste a build ID (the number in Deadlock's build browser), or a YouTube or TikTok link.<br>2. Press <b>Add</b>.<br><br><b>Build ID:</b> the build is added to your builds right away.<br><b>Video link:</b> the app looks for a build ID in the video's description and shows the video and build below. Watch it, then press <b>Keep</b> or <b>Discard</b>. If no ID is found, type it in yourself.">?</span></label>
+            <form id="bp-import-form">
+              <input id="bp-import-id" placeholder="Build ID, or a YouTube / TikTok link" autocomplete="off">
+              <button type="submit" class="primary">Add</button>
+            </form>
+            <div id="bp-import-status" class="status"></div>
+            <div id="bp-import-picks" class="picks"></div>
+          </div>
+          <div id="bp-inbox" class="bp-inbox" hidden></div>
+          <div class="bp-filters">
+            <input id="bp-search" type="search" placeholder="Search hero, build or author…" autocomplete="off">
+            <div class="bp-row">
+              <select id="bp-hero" aria-label="Hero"></select>
+              <select id="bp-focus" aria-label="Focus">
+                <option value="">Any focus</option>
+                <option value="gun">Gun</option>
+                <option value="spirit">Spirit</option>
+                <option value="hybrid">Hybrid</option>
+              </select>
+            </div>
+            <div class="bp-row">
+              <select id="bp-sort" aria-label="Sort">
+                <option value="updated">Recently updated</option>
+                <option value="hero">Hero name</option>
+              </select>
+              <label class="check"><input type="checkbox" id="bp-current"> Current patch only</label>
+            </div>
+            <span id="bp-count" class="hint"></span>
+          </div>
+          <div id="bp-compare-bar" class="bp-compare-bar" hidden></div>
+          <div id="bp-list" class="bp-list"></div>
+          </div>
+        </aside>
+        <div id="bp-detail" class="bp-detail"></div>
+      </div>
+    </section>
+
+
+    <!-- MATCH: timer, map, match setup and item advice on one screen -->
+    <section id="view-match" class="view">
+      <div class="mt-bar">
+        <div class="clock-block">
+          <div id="clock" class="clock">0:00</div>
+          <div id="clock-state" class="clock-state">Stopped</div>
+        </div>
+        <div class="clock-controls">
+          <button id="t-start" class="primary" title="Press the moment you spawn in (the game clock is already at about 0:10 then), or type the game clock and press Enter. Spawns are announced out loud and circled on the map.">Start</button>
+          <button id="t-minus">−5s</button>
+          <button id="t-plus">+5s</button>
+          <form id="t-set" class="set-time">
+            <input id="t-set-input" placeholder="0:10" maxlength="6" aria-label="Game clock time" autocomplete="off">
+            <button type="submit" id="t-set-btn">Set &amp; start</button>
+          </form>
+          <button id="t-reset" title="Reset the timer only">Reset timer</button>
+          <button class="match-ended" title="Reset the timer and this match's heroes and items">Match ended</button>
+          <button id="t-mute" class="t-mute" aria-pressed="false">🔊 Sound</button>
+        </div>
+        <button id="mt-settings-open" class="mt-gear" title="Map layers, time slider and alert settings" aria-label="Settings">⚙</button>
+        <div id="t-set-msg" class="set-msg"></div>
+      </div>
+
+      <!-- Shown while Deadlock isn't writing its log, so players learn the automatic setup exists -->
+      <div id="condebug-tip" class="condebug-tip" hidden>
+        <b>Make heroes fill in by themselves</b>
+        <span>In Steam, right-click <b>Deadlock</b> → <b>Properties</b> → <b>Launch Options</b>, add <code>-condebug</code>, then restart Deadlock. Once, and every match sets itself up.</span>
+        <button id="condebug-copy" class="primary">Copy -condebug</button>
+        <button id="condebug-dismiss" class="link-btn">Don't show again</button>
+      </div>
+
+      <div class="mt-grid">
+        <!-- The main panel: the scoreboard (default) or the map -->
+        <section class="mt-main panel">
+          <div class="mt-main-head">
+            <div class="seg mt-tabs" role="tablist">
+              <button data-tab="board" class="active" role="tab">Scoreboard</button>
+              <button data-tab="map" role="tab">Map</button>
+            </div>
+            <span id="sb-status" class="sb-status"></span>
+            <details id="mt-setup" class="mt-setup">
+              <summary title="Who's in this match: filled in by the game, or pick heroes yourself"><span class="mt-edit">Hero selection</span><span id="mt-setup-summary" class="mt-setup-state"></span></summary>
+              <div class="ia-setup">
+          <div class="ia-detect">
+            <button id="ia-detect" class="primary" title="Asks the Deadlock API's list of live matches (top ~200 only) who's in yours">Look up my match</button>
+            <input id="ia-account" placeholder="Steam friend code" inputmode="numeric" autocomplete="off" aria-label="Steam friend code" hidden>
+            <button id="ia-reset" title="Clear every hero and your build from this section">Reset heroes</button>
+            <span id="ia-detect-msg" class="hint"></span>
+          </div>
+          <div class="ia-teams">
+            <div class="ia-team" data-group="allies"><span class="ia-label">Your team</span><div class="ia-slots"></div></div>
+            <div class="ia-team" data-group="enemies"><span class="ia-label">Enemies</span><div class="ia-slots"></div></div>
+          </div>
+          <div class="ia-head"><button id="ia-edit" hidden>Change heroes</button></div>
+          <div id="ia-picker" class="ia-picker">
+            <div class="ia-pick-bar"><p class="hint" id="ia-pick-hint"></p><button id="ia-done">Done</button></div>
+            <div id="ia-grid" class="ia-grid"></div>
+          </div>
+              </div>
+            </details>
+          </div>
+          <div id="mt-board" class="mt-board"><div id="ia-live-items" class="ia-live-items"></div></div>
+          <div class="mt-map" hidden>
+          <div class="map-toolbar">
+            <div id="map-levels" class="seg">
+              <button data-level="all" class="active">All levels</button>
+              <button data-level="street">Street</button>
+              <button data-level="under">Underground</button>
+            </div>
+            <label class="check"><input type="checkbox" id="map-names"> Camp names</label>
+            <label class="check"><input type="checkbox" id="map-heat"> Kill heatmap</label>
+            <div class="zoom">
+              <button id="map-zoom-in" aria-label="Zoom in">+</button>
+              <button id="map-zoom-out" aria-label="Zoom out">−</button>
+              <button id="map-zoom-reset">Reset</button>
+            </div>
+          </div>
+          <div class="map-frame"><svg id="map-svg" class="map-svg" xmlns="http://www.w3.org/2000/svg"></svg><div id="map-alerts" class="map-alerts" aria-live="polite"></div><div id="map-zoom-hint" class="map-zoom-hint" hidden>Hold Ctrl and scroll to zoom the map</div></div>
+          </div>
+        </section>
+        <div class="mt-side">
+          <div id="next-up" class="panel next-up" aria-live="polite"></div>
+          <div class="panel mt-camps">
+            <h3>Camps <small>tap when cleared</small></h3>
+            <div id="camp-tracker" class="camp-tiles"></div>
+          </div>
+          <div class="panel mt-up5">
+            <h3>Next 5 minutes</h3>
+            <div id="upcoming" class="vtimeline"></div>
+          </div>
+        </div>
+        <div class="mt-buy panel">
+          <h3>Counter Items</h3>
+          <div class="ia-bar ia-build-bar">
+            <label class="ia-label" for="ia-build">Your build</label>
+            <select id="ia-build"></select>
+            <form id="ia-build-id" class="ia-build-id">
+              <input id="ia-build-id-input" placeholder="Import a build ID" inputmode="numeric" autocomplete="off" aria-label="Build ID">
+              <button type="submit">Import</button>
+            </form>
+            <button id="ia-build-save" hidden>Save to my builds</button>
+            <span id="ia-build-msg" class="hint"></span>
+          </div>
+          <p class="hint ia-explain">Items that counter the enemy team.</p>
+          <div id="ia-status" class="status"></div>
+          <div id="ia-focus" class="ia-focus"></div>
+          <div id="ia-columns" class="ia-columns"></div>
+          <div id="ia-results"></div>
+        </div>
+      </div>
+
+      <div id="mt-settings" class="mt-drawer" hidden>
+      <div class="mt-drawer-head"><h3>Match settings</h3><button id="mt-settings-close" aria-label="Close">×</button></div>
+      <details class="mt-more panel" open>
+        <summary><b>Map layers and time slider</b> <span class="hint">choose what the map shows, or scrub to any minute</span></summary>
+        <div class="map-scrubber">
+          <button id="map-play" class="play" aria-label="Play">▶</button>
+          <input id="map-time" type="range" min="0" step="15" value="0" aria-label="Match time">
+          <span id="map-time-label" class="time-label">Any time</span>
+          <button id="map-time-clear">Any time</button>
+          <label class="check"><input type="checkbox" id="map-follow" checked> Follow Match Timer</label>
+        </div>
+        <p class="hint">Ctrl + scroll to zoom, drag to pan. Faded markers haven't spawned yet.
+          <span id="heat-note" hidden>Heatmap: where players died in the last 30 days, <span id="heat-phase"></span>.</span></p>
+        <div class="map-legend">
+          <div id="map-layers"></div>
+          <div class="team-key"><span style="color:#f0a03c">◆ Hidden King</span><span style="color:#5b9cf0">◆ Archmother</span></div>
+        </div>
+      </details>
+
+      <details id="alert-settings" class="mt-more panel alert-settings" open>
+        <summary><b>Alert settings</b> <span class="hint">voice, warning time, which spawns to announce</span></summary>
+        <div class="alert-head">
+          <label class="check"><input type="checkbox" id="al-enabled"> Alerts on</label>
+          <button id="al-test">Test alert</button>
+        </div>
+        <div class="alert-body">
+          <div class="alert-col">
+            <label class="check"><input type="checkbox" id="al-voice"> Voice</label>
+            <label class="check"><input type="checkbox" id="al-chime"> Chime</label>
+            <label class="check"><input type="checkbox" id="al-banner"> Pop-up banner</label>
+            <label class="check"><input type="checkbox" id="al-showmap"> Open this screen on warnings</label>
+          </div>
+          <div class="alert-col">
+            <label class="field">Warn before
+              <select id="al-warn">
+                <option value="0">No warning</option>
+                <option value="15">15 seconds</option>
+                <option value="30">30 seconds</option>
+                <option value="45">45 seconds</option>
+                <option value="60">1 minute</option>
+              </select></label>
+            <label class="field">Voice <select id="al-voice-name"></select></label>
+            <p id="al-natural" class="hint al-natural"></p>
+            <label class="field">Volume <input id="al-volume" type="range" min="0.1" max="1" step="0.05"></label>
+            <label class="field">Speed <input id="al-rate" type="range" min="0.7" max="1.6" step="0.05"></label>
+          </div>
+          <div class="alert-col">
+            <div class="field-label">Announce</div>
+            <div id="al-cats" class="al-cats"></div>
+          </div>
+        </div>
+        <p class="hint">Alerts play while the timer is running, even with the game in front. Keep this window open (it can sit behind the game or on another monitor).</p>
+      </details>
+
+      <details id="addons" class="mt-more panel" open>
+        <summary><b>Add-ons</b> <span class="hint">optional, for people who have the hardware</span></summary>
+        <label class="check"><input type="checkbox" id="addon-streamdeck"> Stream Deck: start the timer, mark camps and see countdowns on its keys</label>
+        <p id="addon-streamdeck-msg" class="hint">Install the WTF Deadlock plugin in the Stream Deck app first (see the README). Off by default.</p>
+      </details>
+      </div>
+    </section>
+
+    <!-- CROSSHAIRS -->
+    <section id="view-crosshairs" class="view">
+      <div class="xh-head">
+        <h2>Find your <span class="hl">crosshair</span></h2>
+        <p class="hint">Press <b>Copy code</b>, then in Deadlock open <b>Settings → Crosshair</b> and paste it with <b>Import</b>.</p>
+      </div>
+      <div class="xh-filters">
+        <input id="xh-search" placeholder="Search names…" autocomplete="off">
+        <div class="xh-cats" role="group" aria-label="Category">
+          <button data-cat="all" class="active">All</button>
+          <button data-cat="streamer">Streamer</button>
+          <button data-cat="normal">Normal</button>
+          <button data-cat="favs">★ Saved</button>
+        </div>
+        <label class="xh-bg">Shape <select id="xh-shape"><option value="">Any shape</option></select></label>
+        <label class="xh-bg">Background <select id="xh-bg">
+          <option value="street">Street</option><option value="sky">Sky</option><option value="dark">Dark</option><option value="light">Light</option>
+        </select></label>
+        <label class="xh-bg"><input type="checkbox" id="xh-zoom"> Zoom 2×</label>
+      </div>
+      <form id="xh-preview" class="xh-preview">
+        <label for="xh-preview-code">See any crosshair code</label>
+        <input id="xh-preview-code" placeholder="Paste a crosshair code" autocomplete="off">
+        <button type="submit">Preview</button>
+        <span id="xh-preview-out" class="xh-preview-out"></span>
+      </form>
+      <div id="xh-status" class="status"></div>
+      <div id="xh-grid" class="xh-grid"></div>
+      <div class="xh-more"><button id="xh-more" hidden>Show more</button></div>
+    </section>
+
+    <!-- MATCHES -->
+    <section id="view-matches" class="view">
+      <h2 class="home-title page-title">Match <span class="hl">history</span></h2>
+      <form id="match-form" class="match-form">
+        <label for="account-id">Steam friend code or SteamID64</label>
+        <input id="account-id" placeholder="e.g. 123456789" autocomplete="off">
+        <select id="match-count" aria-label="Number of matches">
+          <option value="5">Last 5</option>
+          <option value="10">Last 10</option>
+          <option value="20">Last 20</option>
+        </select>
+        <button type="submit" class="primary">Load matches</button>
+      </form>
+      <p class="hint">Friend code: Steam → Friends → Add a Friend. The first load of each match can take a few seconds.</p>
+      <div id="profile-box" class="profile-box"></div>
+      <h3 class="st-section">Recent matches</h3>
+      <div id="match-status" class="status"></div>
+      <div id="match-list"></div>
+    </section>
+
+    <!-- META: every hero's numbers, leaderboards, what an average game looks like -->
+    <section id="view-meta" class="view">
+      <h2 class="home-title page-title">The <span class="hl">meta</span></h2>
+      <p class="hint">All matches from the last two weeks. Click a hero to open it.</p>
+      <div class="st-meta-layout">
+        <div class="panel st-card">
+          <div class="st-cardhead"><span class="kicker">Hero tiers</span>
+            <label class="check">Sort <select id="meta-sort">
+              <option value="tier">Tier</option><option value="win_rate">Win rate</option>
+              <option value="pick_rate">Pick rate</option><option value="ban_rate">Ban rate</option>
+            </select></label></div>
+          <div id="meta-tiers"></div>
+          <p class="hint">Tier mostly follows win rate, nudged up for heroes that are picked and banned a lot.</p>
+        </div>
+        <div class="st-stack">
+          <div class="panel st-card"><span class="kicker">An average game</span><div id="meta-game"></div></div>
+          <div class="panel st-card">
+            <div class="st-cardhead"><span class="kicker">Leaderboard</span>
+              <span><select id="lb-region" aria-label="Region"></select> <select id="lb-hero" aria-label="Hero"></select></span></div>
+            <div id="meta-board"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="item-pop" class="item-pop" hidden></div>
+  <div id="video-modal" class="modal" hidden>
+    <div class="modal-box video-box">
+      <button class="modal-close" id="video-close" aria-label="Close">×</button>
+      <h3 id="video-title"></h3>
+      <div class="video-frame"><iframe id="video-frame" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    </div>
+  </div>
+
+  <div id="live-modal" class="modal" hidden>
+    <div class="modal-box live-box">
+      <button class="modal-close" id="live-close" aria-label="Close">×</button>
+      <h3>Your streamers</h3>
+      <p class="hint">Live now shows when these streamers are on, and whether they're playing Deadlock.</p>
+      <form id="live-add" class="live-add">
+        <input id="live-link" placeholder="twitch.tv/name or youtube.com/@name" autocomplete="off">
+        <button class="primary">Add</button>
+      </form>
+      <div id="live-msg" class="hint"></div>
+      <div id="live-list" class="live-list"></div>
+    </div>
+  </div>
+
+  <div id="welcome-modal" class="modal" hidden>
+    <div class="modal-box welcome-box">
+      <button class="modal-close" id="welcome-close" aria-label="Close">×</button>
+      <div id="welcome-body"></div>
+    </div>
+  </div>
+
+  <div id="phone-modal" class="modal" hidden>
+    <div class="modal-box">
+      <button class="modal-close" id="phone-close" aria-label="Close">×</button>
+      <h3>Open WTF Deadlock on your phone</h3>
+      <div id="phone-off" hidden>
+        <p>Use the app on your phone too: same screens, in a phone layout. This is optional; the app works fully on your PC without it.</p>
+        <p class="hint">Turning it on lets phones on your home Wi-Fi (or Tailscale) open the app with a private link from a QR code. Windows may ask whether to allow Python through the firewall: choose <b>Private networks</b> and click <b>Allow</b>.</p>
+        <button id="phone-enable" class="primary">Turn on phone access</button>
+      </div>
+      <div id="phone-on" hidden>
+        <p class="hint">Scan a code with your phone's camera. Keep this app open on your PC; your phone shows the same screens.</p>
+        <div id="phone-links" class="phone-links"></div>
+      </div>
+      <p id="phone-msg" class="hint"></p>
+      <details class="phone-help">
+        <summary>Phone can't connect?</summary>
+        <ol>
+          <li>Your phone must be on the same Wi-Fi as this PC (or have Tailscale on for the Tailscale code).</li>
+          <li>Windows blocks this if your home network is set to <b>Public</b>: open <b>Settings → Network &amp; internet → Ethernet</b> (or Wi-Fi) and choose <b>Private network</b>.</li>
+          <li>Then turn phone access off and on again below. If Windows asks whether to allow Python on private networks, click <b>Allow</b>.</li>
+        </ol>
+      </details>
+      <button id="phone-disable" class="phone-off-btn" hidden>Turn off phone access</button>
+    </div>
+  </div>
+  <script src="app.js"></script>
+  <script src="alerts.js"></script>
+  <script src="home.js"></script>
+  <script src="builds.js"></script>
+  <script src="items.js"></script>
+  <script src="crosshairs.js"></script>
+  <script src="map.js"></script>
+  <script src="remote.js"></script>
+  <script src="stats.js"></script>
+  <script src="welcome.js"></script>
+</body>
+</html>

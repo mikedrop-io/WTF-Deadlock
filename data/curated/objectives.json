@@ -1,0 +1,287 @@
+{
+ "_about": "Objective positions read from a match demo via the Deadlock API (see scripts/fetch_objective_positions.py). World units; team 0 = Hidden King (Amber), 1 = Archmother (Sapphire). Shrines are not in the demo tables.",
+ "match_id": 119070092,
+ "fetched_at": "2026-10-18T00:55:40+00:00",
+ "objectives": [
+  {
+   "kind": "base_guardian",
+   "team": 0,
+   "world": [
+    -3040,
+    -6756
+   ]
+  },
+  {
+   "kind": "base_guardian",
+   "team": 0,
+   "world": [
+    -3040,
+    -6396
+   ]
+  },
+  {
+   "kind": "base_guardian",
+   "team": 0,
+   "world": [
+    -1488,
+    -5459
+   ]
+  },
+  {
+   "kind": "base_guardian",
+   "team": 0,
+   "world": [
+    -1072,
+    -5454
+   ]
+  },
+  {
+   "kind": "base_guardian",
+   "team": 0,
+   "world": [
+    480,
+    -6756
+   ]
+  },
+  {
+   "kind": "base_guardian",
+   "team": 0,
+   "world": [
+    480,
+    -6396
+   ]
+  },
+  {
+   "kind": "base_guardian",
+   "team": 1,
+   "world": [
+    -480,
+    6396
+   ]
+  },
+  {
+   "kind": "base_guardian",
+   "team": 1,
+   "world": [
+    -480,
+    6788
+   ]
+  },
+  {
+   "kind": "base_guardian",
+   "team": 1,
+   "world": [
+    1064,
+    5454
+   ]
+  },
+  {
+   "kind": "base_guardian",
+   "team": 1,
+   "world": [
+    1496,
+    5454
+   ]
+  },
+  {
+   "kind": "base_guardian",
+   "team": 1,
+   "world": [
+    3040,
+    6396
+   ]
+  },
+  {
+   "kind": "base_guardian",
+   "team": 1,
+   "world": [
+    3040,
+    6788
+   ]
+  },
+  {
+   "kind": "base_sentry",
+   "team": 0,
+   "world": [
+    -1943,
+    -9740
+   ]
+  },
+  {
+   "kind": "base_sentry",
+   "team": 0,
+   "world": [
+    -1568,
+    -9424
+   ]
+  },
+  {
+   "kind": "base_sentry",
+   "team": 0,
+   "world": [
+    -992,
+    -9424
+   ]
+  },
+  {
+   "kind": "base_sentry",
+   "team": 0,
+   "world": [
+    -616,
+    -9740
+   ]
+  },
+  {
+   "kind": "base_sentry",
+   "team": 1,
+   "world": [
+    864,
+    9664
+   ]
+  },
+  {
+   "kind": "base_sentry",
+   "team": 1,
+   "world": [
+    880,
+    10084
+   ]
+  },
+  {
+   "kind": "base_sentry",
+   "team": 1,
+   "world": [
+    1680,
+    10084
+   ]
+  },
+  {
+   "kind": "base_sentry",
+   "team": 1,
+   "world": [
+    1696,
+    9664
+   ]
+  },
+  {
+   "kind": "guardian",
+   "team": 0,
+   "world": [
+    -8192,
+    -1856
+   ]
+  },
+  {
+   "kind": "guardian",
+   "team": 0,
+   "world": [
+    0,
+    -1792
+   ]
+  },
+  {
+   "kind": "guardian",
+   "team": 0,
+   "world": [
+    7040,
+    -1984
+   ]
+  },
+  {
+   "kind": "guardian",
+   "team": 1,
+   "world": [
+    -7040,
+    1984
+   ]
+  },
+  {
+   "kind": "guardian",
+   "team": 1,
+   "world": [
+    0,
+    1792
+   ]
+  },
+  {
+   "kind": "guardian",
+   "team": 1,
+   "world": [
+    8128,
+    1856
+   ]
+  },
+  {
+   "kind": "midboss",
+   "team": null,
+   "world": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "patron",
+   "team": 0,
+   "world": [
+    -1280,
+    -8034
+   ]
+  },
+  {
+   "kind": "patron",
+   "team": 1,
+   "world": [
+    1280,
+    8048
+   ]
+  },
+  {
+   "kind": "walker",
+   "team": 0,
+   "world": [
+    -6272,
+    -4736
+   ]
+  },
+  {
+   "kind": "walker",
+   "team": 0,
+   "world": [
+    -1288,
+    -3472
+   ]
+  },
+  {
+   "kind": "walker",
+   "team": 0,
+   "world": [
+    5628,
+    -5060
+   ]
+  },
+  {
+   "kind": "walker",
+   "team": 1,
+   "world": [
+    -5416,
+    5024
+   ]
+  },
+  {
+   "kind": "walker",
+   "team": 1,
+   "world": [
+    1288,
+    3472
+   ]
+  },
+  {
+   "kind": "walker",
+   "team": 1,
+   "world": [
+    6444,
+    4776
+   ]
+  }
+ ]
+}

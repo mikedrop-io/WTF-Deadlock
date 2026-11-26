@@ -1,0 +1,2 @@
+pyinstaller>=6.10   # only for building WTFDeadlock.exe (scripts/build_exe.py)
+yt-dlp             # only for researching hero guides (captions of guide videos)

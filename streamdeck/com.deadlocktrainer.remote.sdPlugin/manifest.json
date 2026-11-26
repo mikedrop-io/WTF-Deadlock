@@ -1,0 +1,119 @@
+{
+  "Name": "WTF Deadlock",
+  "Version": "0.2.0.0",
+  "Author": "WTF Deadlock",
+  "Description": "Match timer keys for the WTF Deadlock app: camps, the Mid Boss and the Unstable Rift, each with its own picture and countdown.",
+  "Category": "WTF Deadlock",
+  "CategoryIcon": "imgs/plugin/category",
+  "Icon": "imgs/plugin/icon",
+  "CodePath": "bin/plugin.js",
+  "Nodejs": {
+    "Version": "20"
+  },
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.5"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "UUID": "com.deadlocktrainer.remote",
+  "ApplicationsToMonitor": {
+    "windows": [
+      "deadlock.exe"
+    ]
+  },
+  "Profiles": [
+    {
+      "Name": "WTF Deadlock",
+      "DeviceType": 0,
+      "ReadOnly": false,
+      "DontAutoSwitchWhenInstalled": true
+    }
+  ],
+  "Actions": [
+    {
+      "UUID": "com.deadlocktrainer.remote.small",
+      "Name": "Small camp",
+      "Tooltip": "Press when you clear a small camp; counts down its respawn. Press again to reset.",
+      "Icon": "imgs/actions/small",
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/actions/small",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "UUID": "com.deadlocktrainer.remote.medium",
+      "Name": "Medium camp",
+      "Tooltip": "Press when you clear a medium camp; counts down its respawn. Press again to reset.",
+      "Icon": "imgs/actions/medium",
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/actions/medium",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "UUID": "com.deadlocktrainer.remote.large",
+      "Name": "Large camp",
+      "Tooltip": "Press when you clear a large camp; counts down its respawn. Press again to reset.",
+      "Icon": "imgs/actions/large",
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/actions/large",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "UUID": "com.deadlocktrainer.remote.midboss",
+      "Name": "Mid Boss",
+      "Tooltip": "Press when the Mid Boss dies; counts down its respawn. Press again to reset.",
+      "Icon": "imgs/actions/midboss",
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/actions/midboss",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "UUID": "com.deadlocktrainer.remote.rift",
+      "Name": "Unstable Rift",
+      "Tooltip": "Press when you see an Unstable Rift; counts down to the next one. Press again to reset.",
+      "Icon": "imgs/actions/rift",
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/actions/rift",
+          "ShowTitle": false
+        }
+      ]
+    }
+  ]
+}

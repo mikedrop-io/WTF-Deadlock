@@ -14,7 +14,7 @@ DATA = ROOT / "data"   # game data that ships with the app (the same for everyon
 APPDATA = Path(os.environ.get("APPDATA") or Path.home())
 USER = APPDATA / "WTF Deadlock"
 OLD_USER = APPDATA / "Deadlock Trainer"   # the app's name before WTF Deadlock
-# New-user test mode (test_new_user.bat): the app runs on a blank profile in a throwaway folder, as if
+# New-user test mode (set DT_NEW_USER=1): the app runs on a blank profile in a throwaway folder, as if
 # it had never been opened on this PC. Your real settings, builds and history aren't touched.
 NEW_USER = os.environ.get("DT_NEW_USER") == "1"
 if NEW_USER:
